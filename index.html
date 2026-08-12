@@ -1,0 +1,1823 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Drop Fixit Waterproofing – Premium Waterproofing Services in Punjab</title>
+  <meta name="description" content="Drop Fixit Waterproofing – Professional waterproofing and roofing solutions in Bhankharpur, near Zirakpur, Dera Bassi, Punjab. Trusted service, quality results. Call 09878669829." />
+  <meta name="keywords" content="waterproofing, roofing, roof waterproofing, wall waterproofing, Punjab, Zirakpur, Dera Bassi, Bhankharpur" />
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#E85B2A',
+            'primary-dark': '#C94A1C',
+            'primary-light': '#FF7A4D',
+            dark: '#111827',
+            'dark-2': '#1F2937',
+            'dark-3': '#374151',
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            heading: ['Montserrat', 'sans-serif'],
+          },
+          animation: {
+            'fade-up': 'fadeUp 0.6s ease-out forwards',
+            'float': 'float 3s ease-in-out infinite',
+            'pulse-slow': 'pulse 3s ease-in-out infinite',
+          },
+          keyframes: {
+            fadeUp: {
+              '0%': { opacity: '0', transform: 'translateY(30px)' },
+              '100%': { opacity: '1', transform: 'translateY(0)' },
+            },
+            float: {
+              '0%, 100%': { transform: 'translateY(0)' },
+              '50%': { transform: 'translateY(-10px)' },
+            },
+          },
+        },
+      },
+    };
+  </script>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; overflow-x: hidden; }
+    h1, h2, h3, h4 { font-family: 'Montserrat', sans-serif; }
+
+    /* Navbar */
+    .nav-scrolled { background: rgba(17,24,39,0.97) !important; box-shadow: 0 2px 20px rgba(0,0,0,0.4); }
+
+    /* Hero */
+    .hero-bg {
+      background-image: linear-gradient(135deg, rgba(10,10,10,0.78) 0%, rgba(232,91,42,0.35) 100%),
+        url('hero_waterproofing_new.png');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+    }
+    @media (max-width: 768px) { .hero-bg { background-attachment: scroll; } }
+
+    /* Animated counter */
+    .counter-num { font-family: 'Montserrat', sans-serif; }
+
+    /* Services card hover */
+    .service-card { transition: all 0.35s cubic-bezier(.4,0,.2,1); }
+    .service-card:hover { transform: translateY(-8px); box-shadow: 0 25px 50px rgba(232,91,42,0.2); }
+    .service-card:hover .service-icon { background: #E85B2A; color: #fff; transform: scale(1.1) rotate(5deg); }
+    .service-icon { transition: all 0.35s ease; }
+
+    /* Why us cards */
+    .why-card { transition: all 0.3s ease; }
+    .why-card:hover { transform: translateY(-6px); }
+
+    /* Testimonials */
+    .testimonial-slide { transition: all 0.5s ease; }
+
+    /* Process steps */
+    .process-line::after {
+      content: '';
+      position: absolute;
+      top: 32px;
+      left: calc(50% + 32px);
+      width: calc(100% - 64px);
+      height: 2px;
+      background: linear-gradient(90deg, #E85B2A, transparent);
+    }
+
+    /* WhatsApp float */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 90px;
+      right: 20px;
+      z-index: 999;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    /* Sticky call btn mobile */
+    .sticky-call { position: fixed; bottom: 0; left: 0; right: 0; z-index: 998; }
+
+    /* Scroll reveal */
+    .reveal { opacity: 0; transform: translateY(40px); transition: all 0.7s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    /* Active nav link */
+    .nav-link-active { color: #E85B2A !important; }
+
+    /* Hamburger */
+    .hamburger-line { transition: all 0.3s ease; }
+    .hamburger-open .line1 { transform: rotate(45deg) translate(5px, 6px); }
+    .hamburger-open .line2 { opacity: 0; }
+    .hamburger-open .line3 { transform: rotate(-45deg) translate(5px, -6px); }
+
+    /* Mobile menu */
+    #mobile-menu { transition: max-height 0.4s ease, opacity 0.3s ease; max-height: 0; opacity: 0; overflow: hidden; }
+    #mobile-menu.open { max-height: 600px; opacity: 1; }
+
+    /* Section badge */
+    .section-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(232,91,42,0.12); color: #E85B2A;
+      padding: 6px 16px; border-radius: 50px;
+      font-weight: 600; font-size: 0.8rem; letter-spacing: 1px; text-transform: uppercase;
+      border: 1px solid rgba(232,91,42,0.25);
+    }
+
+    /* Star rating */
+    .star { color: #FBBF24; }
+
+    /* Gallery zoom */
+    .gallery-img { overflow: hidden; }
+    .gallery-img img { transition: transform 0.5s ease; }
+    .gallery-img:hover img { transform: scale(1.08); }
+
+    /* ---- Gallery Card Image Enhancements ---- */
+    /* Subtle color boost: all gallery thumbnails */
+    #gallery-grid img {
+      filter: brightness(1.08) contrast(1.06) saturate(1.15);
+      transition: transform 0.5s ease, filter 0.4s ease;
+      object-position: top; /* Hide GPS watermarks at bottom of portrait images */
+    }
+    #gallery-grid .group:hover img {
+      filter: brightness(1.14) contrast(1.08) saturate(1.2);
+    }
+
+    /* Fix sideways image 821 – rotate 90° clockwise in card */
+    #gallery-grid img[src*="6262614019462075821"] {
+      transform: rotate(-90deg) scale(1.4);
+      object-position: center;
+    }
+    #gallery-grid .group:hover img[src*="6262614019462075821"] {
+      transform: rotate(-90deg) scale(1.5);
+    }
+
+    /* GPS-tagged portrait images – push content area to top, hide watermark */
+    #gallery-grid img[src*="6262614019462075763"],
+    #gallery-grid img[src*="6262614019462075764"],
+    #gallery-grid img[src*="6262614019462075765"],
+    #gallery-grid img[src*="6262614019462075767"] {
+      object-position: 50% 20%;
+    }
+
+    /* Lightbox images – full quality, no crop */
+    #lightbox-img {
+      filter: brightness(1.05) contrast(1.04) saturate(1.1);
+    }
+
+    /* CTA gradient */
+    .cta-gradient { background: linear-gradient(135deg, #E85B2A 0%, #C94A1C 50%, #111827 100%); }
+
+    /* Form input */
+    .form-input:focus { outline: none; border-color: #E85B2A; box-shadow: 0 0 0 3px rgba(232,91,42,0.15); }
+
+    /* Scrollbar */
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: #111827; }
+    ::-webkit-scrollbar-thumb { background: #E85B2A; border-radius: 3px; }
+
+    /* Back to top */
+    #back-to-top { transition: all 0.3s ease; opacity: 0; visibility: hidden; }
+    #back-to-top.show { opacity: 1; visibility: visible; }
+
+    /* Ticker */
+    .ticker-wrap { overflow: hidden; }
+    .ticker { display: flex; animation: ticker 25s linear infinite; white-space: nowrap; }
+    .ticker:hover { animation-play-state: paused; }
+    @keyframes ticker { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+  </style>
+</head>
+<body class="bg-dark text-white">
+
+<!-- ============ STICKY TOP BAR ============ -->
+<div class="hidden md:block bg-dark-2 border-b border-gray-700/50 py-2">
+  <div class="max-w-7xl mx-auto px-4 flex justify-between items-center text-sm text-gray-400">
+    <div class="flex items-center gap-6">
+      <a href="tel:09878669829" class="flex items-center gap-2 hover:text-primary transition-colors">
+        <i class="fa fa-phone text-primary"></i> 09878669829
+      </a>
+      <a href="mailto:info@dropfixitwaterproofing.com" class="flex items-center gap-2 hover:text-primary transition-colors">
+        <i class="fa fa-envelope text-primary"></i> info@dropfixitwaterproofing.com
+      </a>
+    </div>
+    <div class="flex items-center gap-4">
+      <span class="flex items-center gap-1"><i class="fa fa-clock text-primary"></i> Open 24 hours</span>
+      <div class="flex items-center gap-2 ml-2">
+        <a href="#" class="w-7 h-7 rounded-full bg-dark-3 hover:bg-primary transition-colors flex items-center justify-center text-xs"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="w-7 h-7 rounded-full bg-dark-3 hover:bg-primary transition-colors flex items-center justify-center text-xs"><i class="fab fa-instagram"></i></a>
+        <a href="https://wa.me/919878669829" class="w-7 h-7 rounded-full bg-dark-3 hover:bg-green-500 transition-colors flex items-center justify-center text-xs"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ NAVBAR ============ -->
+<nav id="navbar" class="sticky top-0 z-50 bg-dark/95 backdrop-blur-sm transition-all duration-300 border-b border-gray-700/30">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-16 md:h-18">
+
+      <!-- Logo -->
+      <a href="#home" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center group-hover:bg-primary-dark transition-colors">
+          <i class="fa fa-home text-white text-lg"></i>
+        </div>
+        <div>
+          <div class="font-heading font-800 text-white text-base md:text-lg leading-tight">Drop Fixit</div>
+          <div class="font-heading font-700 text-primary text-base md:text-lg leading-tight">Waterproofing</div>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <div class="hidden lg:flex items-center gap-8">
+        <a href="#home" class="nav-link text-gray-300 hover:text-primary font-medium transition-colors text-sm">Home</a>
+        <a href="#about" class="nav-link text-gray-300 hover:text-primary font-medium transition-colors text-sm">About</a>
+        <a href="#services" class="nav-link text-gray-300 hover:text-primary font-medium transition-colors text-sm">Services</a>
+        <a href="#process" class="nav-link text-gray-300 hover:text-primary font-medium transition-colors text-sm">Process</a>
+        <a href="#gallery" class="nav-link text-gray-300 hover:text-primary font-medium transition-colors text-sm">Gallery</a>
+        <a href="#testimonials" class="nav-link text-gray-300 hover:text-primary font-medium transition-colors text-sm">Reviews</a>
+        <a href="#contact" class="nav-link text-gray-300 hover:text-primary font-medium transition-colors text-sm">Contact</a>
+      </div>
+
+      <!-- Desktop CTA -->
+      <div class="hidden lg:flex items-center gap-3">
+        <a href="https://wa.me/919878669829" target="_blank"
+          class="flex items-center gap-2 bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg font-semibold text-sm transition-all">
+          <i class="fab fa-whatsapp"></i> WhatsApp
+        </a>
+        <a href="tel:09878669829"
+          class="flex items-center gap-2 bg-primary hover:bg-primary-dark text-white px-5 py-2 rounded-lg font-semibold text-sm transition-all">
+          <i class="fa fa-phone"></i> Call Now
+        </a>
+      </div>
+
+      <!-- Hamburger -->
+      <button id="hamburger" class="lg:hidden flex flex-col gap-1.5 p-2" aria-label="Toggle Menu">
+        <span class="hamburger-line line1 block w-6 h-0.5 bg-white"></span>
+        <span class="hamburger-line line2 block w-6 h-0.5 bg-white"></span>
+        <span class="hamburger-line line3 block w-6 h-0.5 bg-white"></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="lg:hidden bg-dark-2 border-t border-gray-700/50">
+    <div class="px-4 py-4 flex flex-col gap-1">
+      <a href="#home" class="mobile-nav-link py-3 px-4 text-gray-200 hover:text-primary hover:bg-dark-3 rounded-lg transition-all font-medium">Home</a>
+      <a href="#about" class="mobile-nav-link py-3 px-4 text-gray-200 hover:text-primary hover:bg-dark-3 rounded-lg transition-all font-medium">About</a>
+      <a href="#services" class="mobile-nav-link py-3 px-4 text-gray-200 hover:text-primary hover:bg-dark-3 rounded-lg transition-all font-medium">Services</a>
+      <a href="#process" class="mobile-nav-link py-3 px-4 text-gray-200 hover:text-primary hover:bg-dark-3 rounded-lg transition-all font-medium">Our Process</a>
+      <a href="#gallery" class="mobile-nav-link py-3 px-4 text-gray-200 hover:text-primary hover:bg-dark-3 rounded-lg transition-all font-medium">Gallery</a>
+      <a href="#testimonials" class="mobile-nav-link py-3 px-4 text-gray-200 hover:text-primary hover:bg-dark-3 rounded-lg transition-all font-medium">Reviews</a>
+      <a href="#contact" class="mobile-nav-link py-3 px-4 text-gray-200 hover:text-primary hover:bg-dark-3 rounded-lg transition-all font-medium">Contact</a>
+      <div class="flex gap-3 mt-3 pt-3 border-t border-gray-700/50">
+        <a href="tel:09878669829" class="flex-1 bg-primary text-white py-3 rounded-lg font-semibold text-center text-sm flex items-center justify-center gap-2">
+          <i class="fa fa-phone"></i> Call Now
+        </a>
+        <a href="https://wa.me/919878669829" target="_blank" class="flex-1 bg-green-600 text-white py-3 rounded-lg font-semibold text-center text-sm flex items-center justify-center gap-2">
+          <i class="fab fa-whatsapp"></i> WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ HERO SECTION ============ -->
+<section id="home" class="hero-bg min-h-screen flex items-center relative overflow-hidden">
+  <!-- Decorative elements -->
+  <div class="absolute top-20 right-10 w-64 h-64 bg-primary/10 rounded-full blur-3xl"></div>
+  <div class="absolute bottom-20 left-10 w-80 h-80 bg-primary/5 rounded-full blur-3xl"></div>
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 md:py-32 w-full">
+    <div class="grid lg:grid-cols-2 gap-12 items-center">
+      <div class="reveal">
+        <div class="section-badge mb-6">
+          <i class="fa fa-star"></i> Punjab's #1 Waterproofing Experts
+        </div>
+        <h1 class="font-heading text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black leading-tight mb-6">
+          <span class="text-white">Protect Your</span><br />
+          <span class="text-primary">Roof & Walls</span><br />
+          <span class="text-white">Forever</span>
+        </h1>
+        <p class="text-gray-300 text-base md:text-lg leading-relaxed mb-8 max-w-lg">
+          Expert waterproofing solutions for roofs, walls, basements & terraces. Trusted by hundreds of homeowners and businesses across Punjab with guaranteed results.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 mb-10">
+          <a href="tel:09878669829"
+            class="bg-primary hover:bg-primary-dark text-white px-8 py-4 rounded-xl font-bold text-lg transition-all transform hover:scale-105 flex items-center justify-center gap-3 shadow-lg shadow-primary/30">
+            <i class="fa fa-phone animate-pulse-slow"></i> Call: 09878669829
+          </a>
+          <a href="#services"
+            class="border-2 border-white/30 hover:border-primary text-white hover:text-primary px-8 py-4 rounded-xl font-bold text-lg transition-all flex items-center justify-center gap-3 backdrop-blur-sm">
+            Our Services <i class="fa fa-arrow-right"></i>
+          </a>
+        </div>
+        <!-- Trust badges -->
+        <div class="flex flex-wrap gap-6">
+          <div class="flex items-center gap-2 text-sm text-gray-300">
+            <div class="w-8 h-8 bg-primary/20 rounded-full flex items-center justify-center"><i class="fa fa-check text-primary text-xs"></i></div>
+            10+ Years Experience
+          </div>
+          <div class="flex items-center gap-2 text-sm text-gray-300">
+            <div class="w-8 h-8 bg-primary/20 rounded-full flex items-center justify-center"><i class="fa fa-check text-primary text-xs"></i></div>
+            500+ Projects Done
+          </div>
+          <div class="flex items-center gap-2 text-sm text-gray-300">
+            <div class="w-8 h-8 bg-primary/20 rounded-full flex items-center justify-center"><i class="fa fa-check text-primary text-xs"></i></div>
+            5-Year Warranty
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero card -->
+      <div class="hidden lg:block">
+        <div class="bg-dark-2/80 backdrop-blur-md border border-gray-700/50 rounded-3xl p-8 reveal">
+          <h3 class="font-heading text-xl font-bold text-white mb-6">Get a Free Quote Today</h3>
+          <form id="hero-form" class="space-y-4">
+            <div>
+              <input type="text" placeholder="Your Name" required
+                class="form-input w-full bg-dark-3 border border-gray-600 rounded-xl px-4 py-3 text-white placeholder-gray-400 text-sm transition-all" />
+            </div>
+            <div>
+              <input type="tel" placeholder="Phone Number" required
+                class="form-input w-full bg-dark-3 border border-gray-600 rounded-xl px-4 py-3 text-white placeholder-gray-400 text-sm transition-all" />
+            </div>
+            <div>
+              <select class="form-input w-full bg-dark-3 border border-gray-600 rounded-xl px-4 py-3 text-gray-400 text-sm transition-all">
+                <option value="">Select Service</option>
+                <option>Roof Waterproofing</option>
+                <option>Terrace Waterproofing</option>
+                <option>Wall Waterproofing</option>
+                <option>Basement Waterproofing</option>
+                <option>Bathroom Waterproofing</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div>
+              <textarea placeholder="Describe your problem..." rows="3"
+                class="form-input w-full bg-dark-3 border border-gray-600 rounded-xl px-4 py-3 text-white placeholder-gray-400 text-sm transition-all resize-none"></textarea>
+            </div>
+            <button type="submit"
+              class="w-full bg-primary hover:bg-primary-dark text-white py-4 rounded-xl font-bold text-base transition-all transform hover:scale-[1.02] shadow-lg shadow-primary/30">
+              Get Free Estimate <i class="fa fa-arrow-right ml-2"></i>
+            </button>
+          </form>
+          <p class="text-gray-500 text-xs text-center mt-3">✓ No obligation · ✓ 100% Free · ✓ Quick response</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll indicator -->
+  <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 animate-bounce">
+    <span class="text-gray-400 text-xs tracking-widest">SCROLL</span>
+    <i class="fa fa-chevron-down text-primary"></i>
+  </div>
+</section>
+
+<!-- ============ STATS TICKER ============ -->
+<div class="bg-primary py-3 overflow-hidden">
+  <div class="ticker-wrap">
+    <div class="ticker">
+      <span class="px-8 font-semibold text-sm">✦ 500+ Projects Completed</span>
+      <span class="px-8 font-semibold text-sm">✦ 10+ Years Experience</span>
+      <span class="px-8 font-semibold text-sm">✦ 5-Year Waterproofing Warranty</span>
+      <span class="px-8 font-semibold text-sm">✦ 100% Customer Satisfaction</span>
+      <span class="px-8 font-semibold text-sm">✦ Expert Team of Professionals</span>
+      <span class="px-8 font-semibold text-sm">✦ Free Site Inspection</span>
+      <span class="px-8 font-semibold text-sm">✦ 500+ Projects Completed</span>
+      <span class="px-8 font-semibold text-sm">✦ 10+ Years Experience</span>
+      <span class="px-8 font-semibold text-sm">✦ 5-Year Waterproofing Warranty</span>
+      <span class="px-8 font-semibold text-sm">✦ 100% Customer Satisfaction</span>
+      <span class="px-8 font-semibold text-sm">✦ Expert Team of Professionals</span>
+      <span class="px-8 font-semibold text-sm">✦ Free Site Inspection</span>
+    </div>
+  </div>
+</div>
+
+<!-- ============ STATS COUNTER ============ -->
+<section class="bg-dark-2 py-14 md:py-20 border-b border-gray-800">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
+      <div class="text-center reveal">
+        <div class="text-4xl md:text-5xl font-black font-heading text-primary counter-num" data-target="500">0</div>
+        <div class="text-gray-400 text-sm md:text-base mt-2 font-medium">Projects Done</div>
+      </div>
+      <div class="text-center reveal">
+        <div class="text-4xl md:text-5xl font-black font-heading text-primary counter-num" data-target="10">0</div>
+        <div class="text-gray-400 text-sm md:text-base mt-2 font-medium">Years Experience</div>
+      </div>
+      <div class="text-center reveal">
+        <div class="text-4xl md:text-5xl font-black font-heading text-primary counter-num" data-target="98">0</div>
+        <div class="text-gray-400 text-sm md:text-base mt-2 font-medium">% Satisfaction Rate</div>
+      </div>
+      <div class="text-center reveal">
+        <div class="text-4xl md:text-5xl font-black font-heading text-primary counter-num" data-target="5">0</div>
+        <div class="text-gray-400 text-sm md:text-base mt-2 font-medium">Year Warranty</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT SECTION ============ -->
+<section id="about" class="py-16 md:py-24 bg-dark">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+      <!-- Image side -->
+      <div class="relative reveal">
+        <div class="rounded-3xl overflow-hidden shadow-2xl">
+          <img src="about_worker_new.png" alt="Drop Fixit Waterproofing team at work" class="w-full h-80 md:h-96 object-cover" style="filter: brightness(1.05) contrast(1.05) saturate(1.1);" />
+        </div>
+        <!-- Floating badge -->
+        <div class="absolute -bottom-6 -right-6 bg-primary text-white p-5 rounded-2xl shadow-2xl shadow-primary/30 text-center">
+          <div class="text-3xl font-black font-heading">10+</div>
+          <div class="text-xs font-semibold mt-1">Years of<br />Excellence</div>
+        </div>
+        <!-- Experience tag -->
+        <div class="absolute top-6 -left-6 bg-dark-2 border border-gray-700 text-white p-4 rounded-2xl shadow-xl">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 bg-primary/20 rounded-full flex items-center justify-center">
+              <i class="fa fa-shield-halved text-primary"></i>
+            </div>
+            <div>
+              <div class="text-xs text-gray-400">Certified</div>
+              <div class="font-bold text-sm">Professionals</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Content side -->
+      <div class="reveal">
+        <div class="section-badge mb-4">About Us</div>
+        <h2 class="font-heading text-3xl md:text-4xl lg:text-5xl font-black text-white leading-tight mb-6">
+          Punjab's Most Trusted<br /><span class="text-primary">Waterproofing Service</span>
+        </h2>
+        <p class="text-gray-400 leading-relaxed mb-6">
+          Drop Fixit Waterproofing is a premier waterproofing and roofing services company based in Bhankharpur, near Zirakpur, Dera Bassi, Punjab. With over a decade of experience, we specialize in providing comprehensive waterproofing solutions that protect your property from water damage, leakage, and structural deterioration.
+        </p>
+        <p class="text-gray-400 leading-relaxed mb-8">
+          Our team of certified professionals uses the latest techniques and premium-quality materials to ensure long-lasting results. From residential buildings to commercial complexes, we deliver excellence in every project.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+          <div class="flex items-start gap-3">
+            <div class="w-8 h-8 bg-primary/20 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
+              <i class="fa fa-check text-primary text-sm"></i>
+            </div>
+            <div>
+              <div class="font-semibold text-white text-sm">Free Site Inspection</div>
+              <div class="text-gray-400 text-xs mt-0.5">We assess your property at no cost</div>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <div class="w-8 h-8 bg-primary/20 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
+              <i class="fa fa-check text-primary text-sm"></i>
+            </div>
+            <div>
+              <div class="font-semibold text-white text-sm">Premium Materials</div>
+              <div class="text-gray-400 text-xs mt-0.5">Top-quality waterproofing products</div>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <div class="w-8 h-8 bg-primary/20 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
+              <i class="fa fa-check text-primary text-sm"></i>
+            </div>
+            <div>
+              <div class="font-semibold text-white text-sm">5-Year Warranty</div>
+              <div class="text-gray-400 text-xs mt-0.5">Guaranteed workmanship warranty</div>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <div class="w-8 h-8 bg-primary/20 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
+              <i class="fa fa-check text-primary text-sm"></i>
+            </div>
+            <div>
+              <div class="font-semibold text-white text-sm">Expert Team</div>
+              <div class="text-gray-400 text-xs mt-0.5">Skilled and certified professionals</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a href="tel:09878669829" class="bg-primary hover:bg-primary-dark text-white px-7 py-3.5 rounded-xl font-bold transition-all flex items-center justify-center gap-2">
+            <i class="fa fa-phone"></i> Call Us Now
+          </a>
+          <a href="https://maps.app.goo.gl/ZVuL7nAPqfJdk6cV6" target="_blank" class="border border-gray-600 hover:border-primary text-gray-300 hover:text-primary px-7 py-3.5 rounded-xl font-semibold transition-all flex items-center justify-center gap-2">
+            <i class="fa fa-location-dot"></i> View on Maps
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES SECTION ============ -->
+<section id="services" class="py-16 md:py-24 bg-dark-2">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-12 md:mb-16 reveal">
+      <div class="section-badge mb-4 mx-auto inline-flex">Our Services</div>
+      <h2 class="font-heading text-3xl md:text-4xl lg:text-5xl font-black text-white mb-4">
+        Complete Waterproofing<br /><span class="text-primary">Solutions</span>
+      </h2>
+      <p class="text-gray-400 max-w-2xl mx-auto text-base md:text-lg">
+        From rooftops to basements, we provide end-to-end waterproofing services with guaranteed results and premium materials.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+
+      <!-- Service 1 -->
+      <div class="service-card bg-dark rounded-2xl overflow-hidden border border-gray-700/50 reveal flex flex-col h-full">
+        <div class="h-48 overflow-hidden relative">
+          <img src="roof_waterproof_service.png" alt="Roof Waterproofing" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" />
+          <div class="absolute top-4 left-4 service-icon w-10 h-10 bg-primary rounded-xl flex items-center justify-center text-white text-lg">
+            <i class="fa fa-house-chimney"></i>
+          </div>
+        </div>
+        <div class="p-6 flex-grow flex flex-col justify-between">
+          <div>
+            <h3 class="font-heading font-bold text-xl text-white mb-3">Roof Waterproofing</h3>
+            <p class="text-gray-400 text-sm leading-relaxed mb-4">Comprehensive roof waterproofing using premium membranes and coatings that stop leaks and protect your structure for years.</p>
+            <ul class="space-y-2 text-sm text-gray-400">
+              <li class="flex items-center gap-2"><i class="fa fa-check-circle text-primary text-xs"></i> Elastomeric coatings</li>
+              <li class="flex items-center gap-2"><i class="fa fa-check-circle text-primary text-xs"></i> Bituminous membrane</li>
+              <li class="flex items-center gap-2"><i class="fa fa-check-circle text-primary text-xs"></i> Leak detection & repair</li>
+            </ul>
+          </div>
+          <a href="#contact" class="mt-6 inline-flex items-center gap-2 text-primary font-semibold text-sm hover:gap-4 transition-all">
+            Get Quote <i class="fa fa-arrow-right text-xs"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Service 2 -->
+      <div class="service-card bg-dark rounded-2xl overflow-hidden border border-gray-700/50 reveal flex flex-col h-full">
+        <div class="h-48 overflow-hidden relative">
+          <img src="hero_roofing.png" alt="Terrace Waterproofing" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" />
+          <div class="absolute top-4 left-4 service-icon w-10 h-10 bg-primary rounded-xl flex items-center justify-center text-white text-lg">
+            <i class="fa fa-layer-group"></i>
+          </div>
+        </div>
+        <div class="p-6 flex-grow flex flex-col justify-between">
+          <div>
+            <h3 class="font-heading font-bold text-xl text-white mb-3">Terrace Waterproofing</h3>
+            <p class="text-gray-400 text-sm leading-relaxed mb-4">Specialized terrace treatment to prevent water seepage and dampness, extending the life of your slab and structure.</p>
+            <ul class="space-y-2 text-sm text-gray-400">
+              <li class="flex items-center gap-2"><i class="fa fa-check-circle text-primary text-xs"></i> Crystalline waterproofing</li>
+              <li class="flex items-center gap-2"><i class="fa fa-check-circle text-primary text-xs"></i> Slope correction</li>
+              <li class="flex items-center gap-2"><i class="fa fa-check-circle text-primary text-xs"></i> Crack sealing</li>
+            </ul>
+          </div>
+          <a href="#contact" class="mt-6 inline-flex items-center gap-2 text-primary font-semibold text-sm hover:gap-4 transition-all">
+            Get Quote <i class="fa fa-arrow-right text-xs"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Service 3 -->
+      <div class="service-card bg-dark rounded-2xl overflow-hidden border border-gray-700/50 reveal flex flex-col h-full">
+        <div class="h-48 overflow-hidden relative">
+          <img src="waterproofing_work.png" alt="Wall Waterproofing" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" />
+          <div class="absolute top-4 left-4 service-icon w-10 h-10 bg-primary rounded-xl flex items-center justify-center text-white text-lg">
+            <i class="fa fa-wall"></i>
+          </div>
+        </div>
+        <div class="p-6 flex-grow flex flex-col justify-between">
+          <div>
+            <h3 class="font-heading font-bold text-xl text-white mb-3">Wall Waterproofing</h3>
+            <p class="text-gray-400 text-sm leading-relaxed mb-4">External and internal wall waterproofing to prevent rising damp, seepage, and wall damage from moisture infiltration.</p>
+            <ul class="space-y-2 text-sm text-gray-400">
+              <li class="flex items-center gap-2"><i class="fa fa-check-circle text-primary text-xs"></i> Exterior wall coating</li>
+              <li class="flex items-center gap-2"><i class="fa fa-check-circle text-primary text-xs"></i> Rising damp treatment</li>
+              <li class="flex items-center gap-2"><i class="fa fa-check-circle text-primary text-xs"></i> Anti-fungal treatment</li>
+            </ul>
+          </div>
+          <a href="#contact" class="mt-6 inline-flex items-center gap-2 text-primary font-semibold text-sm hover:gap-4 transition-all">
+            Get Quote <i class="fa fa-arrow-right text-xs"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Service 4 -->
+      <div class="service-card bg-dark rounded-2xl overflow-hidden border border-gray-700/50 reveal flex flex-col h-full">
+        <div class="h-48 overflow-hidden relative">
+          <img src="basement_waterproof.jpg" alt="Basement Waterproofing" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" />
+          <div class="absolute top-4 left-4 service-icon w-10 h-10 bg-primary rounded-xl flex items-center justify-center text-white text-lg">
+            <i class="fa fa-stairs"></i>
+          </div>
+        </div>
+        <div class="p-6 flex-grow flex flex-col justify-between">
+          <div>
+            <h3 class="font-heading font-bold text-xl text-white mb-3">Basement Waterproofing</h3>
+            <p class="text-gray-400 text-sm leading-relaxed mb-4">Complete basement waterproofing solutions to protect underground spaces from groundwater, flooding, and moisture damage.</p>
+            <ul class="space-y-2 text-sm text-gray-400">
+              <li class="flex items-center gap-2"><i class="fa fa-check-circle text-primary text-xs"></i> Interior drainage systems</li>
+              <li class="flex items-center gap-2"><i class="fa fa-check-circle text-primary text-xs"></i> Waterproof membranes</li>
+              <li class="flex items-center gap-2"><i class="fa fa-check-circle text-primary text-xs"></i> Sump pump installation</li>
+            </ul>
+          </div>
+          <a href="#contact" class="mt-6 inline-flex items-center gap-2 text-primary font-semibold text-sm hover:gap-4 transition-all">
+            Get Quote <i class="fa fa-arrow-right text-xs"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Service 5 -->
+      <div class="service-card bg-dark rounded-2xl overflow-hidden border border-gray-700/50 reveal flex flex-col h-full">
+        <div class="h-48 overflow-hidden relative">
+          <img src="bathroom_waterproof.jpg" alt="Bathroom Waterproofing" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" />
+          <div class="absolute top-4 left-4 service-icon w-10 h-10 bg-primary rounded-xl flex items-center justify-center text-white text-lg">
+            <i class="fa fa-bath"></i>
+          </div>
+        </div>
+        <div class="p-6 flex-grow flex flex-col justify-between">
+          <div>
+            <h3 class="font-heading font-bold text-xl text-white mb-3">Bathroom Waterproofing</h3>
+            <p class="text-gray-400 text-sm leading-relaxed mb-4">Prevent bathroom leaks from damaging your walls and ceiling below. Long-lasting bathroom floor and wall treatment.</p>
+            <ul class="space-y-2 text-sm text-gray-400">
+              <li class="flex items-center gap-2"><i class="fa fa-check-circle text-primary text-xs"></i> Floor waterproofing</li>
+              <li class="flex items-center gap-2"><i class="fa fa-check-circle text-primary text-xs"></i> Wall tile waterproofing</li>
+              <li class="flex items-center gap-2"><i class="fa fa-check-circle text-primary text-xs"></i> Grout sealing</li>
+            </ul>
+          </div>
+          <a href="#contact" class="mt-6 inline-flex items-center gap-2 text-primary font-semibold text-sm hover:gap-4 transition-all">
+            Get Quote <i class="fa fa-arrow-right text-xs"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Service 6 -->
+      <div class="service-card bg-dark rounded-2xl overflow-hidden border border-gray-700/50 reveal flex flex-col h-full">
+        <div class="h-48 overflow-hidden relative">
+          <img src="about_team.png" alt="Water Tank Waterproofing" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" />
+          <div class="absolute top-4 left-4 service-icon w-10 h-10 bg-primary rounded-xl flex items-center justify-center text-white text-lg">
+            <i class="fa fa-droplet"></i>
+          </div>
+        </div>
+        <div class="p-6 flex-grow flex flex-col justify-between">
+          <div>
+            <h3 class="font-heading font-bold text-xl text-white mb-3">Water Tank Waterproofing</h3>
+            <p class="text-gray-400 text-sm leading-relaxed mb-4">Food-safe waterproofing solutions for overhead and underground water tanks to prevent leakage and contamination.</p>
+            <ul class="space-y-2 text-sm text-gray-400">
+              <li class="flex items-center gap-2"><i class="fa fa-check-circle text-primary text-xs"></i> Non-toxic coatings</li>
+              <li class="flex items-center gap-2"><i class="fa fa-check-circle text-primary text-xs"></i> Crack repair</li>
+              <li class="flex items-center gap-2"><i class="fa fa-check-circle text-primary text-xs"></i> Chlorination included</li>
+            </ul>
+          </div>
+          <a href="#contact" class="mt-6 inline-flex items-center gap-2 text-primary font-semibold text-sm hover:gap-4 transition-all">
+            Get Quote <i class="fa fa-arrow-right text-xs"></i>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY CHOOSE US ============ -->
+<section class="py-16 md:py-24 bg-dark">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid lg:grid-cols-2 gap-12 items-center">
+      <div class="reveal">
+        <div class="section-badge mb-4">Why Choose Us</div>
+        <h2 class="font-heading text-3xl md:text-4xl lg:text-5xl font-black text-white leading-tight mb-6">
+          We Deliver Results,<br /><span class="text-primary">Not Just Promises</span>
+        </h2>
+        <p class="text-gray-400 leading-relaxed mb-8">
+          Our commitment to quality, transparency, and customer satisfaction sets us apart. We use only the best materials and proven techniques backed by years of expertise.
+        </p>
+
+        <div class="space-y-5">
+          <div class="why-card flex gap-4 bg-dark-2 border border-gray-700/40 rounded-2xl p-5">
+            <div class="w-12 h-12 bg-primary rounded-xl flex items-center justify-center flex-shrink-0">
+              <i class="fa fa-magnifying-glass text-white"></i>
+            </div>
+            <div>
+              <h4 class="font-heading font-bold text-white mb-1">Free Site Inspection</h4>
+              <p class="text-gray-400 text-sm">Our experts visit your property at no charge and provide a detailed assessment and customized solution.</p>
+            </div>
+          </div>
+          <div class="why-card flex gap-4 bg-dark-2 border border-gray-700/40 rounded-2xl p-5">
+            <div class="w-12 h-12 bg-primary rounded-xl flex items-center justify-center flex-shrink-0">
+              <i class="fa fa-award text-white"></i>
+            </div>
+            <div>
+              <h4 class="font-heading font-bold text-white mb-1">Certified & Experienced</h4>
+              <p class="text-gray-400 text-sm">10+ years of experience with a certified team trained in the latest waterproofing technologies and methods.</p>
+            </div>
+          </div>
+          <div class="why-card flex gap-4 bg-dark-2 border border-gray-700/40 rounded-2xl p-5">
+            <div class="w-12 h-12 bg-primary rounded-xl flex items-center justify-center flex-shrink-0">
+              <i class="fa fa-shield-halved text-white"></i>
+            </div>
+            <div>
+              <h4 class="font-heading font-bold text-white mb-1">5-Year Written Warranty</h4>
+              <p class="text-gray-400 text-sm">All our waterproofing work comes with a written 5-year warranty. If it leaks, we fix it free of charge.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <div class="relative rounded-3xl overflow-hidden shadow-2xl">
+          <img src="waterproofing_work.png" alt="Waterproofing work" class="w-full h-80 md:h-[480px] object-cover" />
+          <div class="absolute inset-0 bg-gradient-to-t from-dark/80 to-transparent"></div>
+          <div class="absolute bottom-8 left-8 right-8">
+            <div class="bg-dark-2/90 backdrop-blur-md rounded-2xl p-5 border border-gray-700/50">
+              <div class="flex items-center gap-3 mb-3">
+                <div class="flex -space-x-2">
+                  <div class="w-8 h-8 bg-primary rounded-full flex items-center justify-center text-xs font-bold border-2 border-dark-2">R</div>
+                  <div class="w-8 h-8 bg-blue-500 rounded-full flex items-center justify-center text-xs font-bold border-2 border-dark-2">S</div>
+                  <div class="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center text-xs font-bold border-2 border-dark-2">A</div>
+                </div>
+                <div class="text-sm text-gray-300">500+ Happy Clients</div>
+              </div>
+              <div class="flex items-center gap-1 mb-1">
+                <i class="fa fa-star text-yellow-400 text-sm"></i>
+                <i class="fa fa-star text-yellow-400 text-sm"></i>
+                <i class="fa fa-star text-yellow-400 text-sm"></i>
+                <i class="fa fa-star text-yellow-400 text-sm"></i>
+                <i class="fa fa-star text-yellow-400 text-sm"></i>
+                <span class="text-white font-bold text-sm ml-1">4.9/5.0</span>
+              </div>
+              <p class="text-gray-400 text-xs">Based on 200+ Google Reviews</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS SECTION ============ -->
+<section id="process" class="py-16 md:py-24 bg-dark-2">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-12 md:mb-16 reveal">
+      <div class="section-badge mb-4 mx-auto inline-flex">Our Process</div>
+      <h2 class="font-heading text-3xl md:text-4xl lg:text-5xl font-black text-white mb-4">
+        How We Work –<br /><span class="text-primary">Simple & Transparent</span>
+      </h2>
+      <p class="text-gray-400 max-w-xl mx-auto">From your first call to project completion, our streamlined process ensures a smooth and stress-free experience.</p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="text-center reveal">
+        <div class="w-16 h-16 bg-primary rounded-2xl flex items-center justify-center text-2xl text-white mx-auto mb-5 shadow-lg shadow-primary/30">
+          <i class="fa fa-phone"></i>
+        </div>
+        <div class="text-primary font-black text-4xl font-heading mb-2">01</div>
+        <h3 class="font-heading font-bold text-white text-lg mb-2">Contact Us</h3>
+        <p class="text-gray-400 text-sm leading-relaxed">Call us or fill out the form. We'll respond within hours to schedule your site visit.</p>
+      </div>
+
+      <div class="text-center reveal">
+        <div class="w-16 h-16 bg-primary rounded-2xl flex items-center justify-center text-2xl text-white mx-auto mb-5 shadow-lg shadow-primary/30">
+          <i class="fa fa-magnifying-glass"></i>
+        </div>
+        <div class="text-primary font-black text-4xl font-heading mb-2">02</div>
+        <h3 class="font-heading font-bold text-white text-lg mb-2">Site Inspection</h3>
+        <p class="text-gray-400 text-sm leading-relaxed">Our expert visits your property FREE of charge and assesses the waterproofing needs.</p>
+      </div>
+
+      <div class="text-center reveal">
+        <div class="w-16 h-16 bg-primary rounded-2xl flex items-center justify-center text-2xl text-white mx-auto mb-5 shadow-lg shadow-primary/30">
+          <i class="fa fa-file-invoice"></i>
+        </div>
+        <div class="text-primary font-black text-4xl font-heading mb-2">03</div>
+        <h3 class="font-heading font-bold text-white text-lg mb-2">Get a Quote</h3>
+        <p class="text-gray-400 text-sm leading-relaxed">We provide a detailed, transparent quote with no hidden charges. You approve and we begin.</p>
+      </div>
+
+      <div class="text-center reveal">
+        <div class="w-16 h-16 bg-primary rounded-2xl flex items-center justify-center text-2xl text-white mx-auto mb-5 shadow-lg shadow-primary/30">
+          <i class="fa fa-hard-hat"></i>
+        </div>
+        <div class="text-primary font-black text-4xl font-heading mb-2">04</div>
+        <h3 class="font-heading font-bold text-white text-lg mb-2">Work & Warranty</h3>
+        <p class="text-gray-400 text-sm leading-relaxed">Expert team completes the work on time. We issue a written 5-year warranty certificate.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY SECTION ============ -->
+<section id="gallery" class="py-16 md:py-24 bg-dark">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    
+    <!-- Section Header -->
+    <div class="text-center mb-10 reveal">
+      <div class="section-badge mb-4 mx-auto inline-flex">Our Work Portfolio</div>
+      <h2 class="font-heading text-3xl md:text-4xl lg:text-5xl font-black text-white mb-4">
+        Projects & Video <span class="text-primary">Gallery</span>
+      </h2>
+      <p class="text-gray-400 max-w-2xl mx-auto text-base md:text-lg">
+        Explore 70+ real project photos and live work videos from residential & commercial waterproofing sites across Punjab.
+      </p>
+    </div>
+
+    <!-- Filter Tabs -->
+    <div class="flex flex-wrap items-center justify-center gap-2 md:gap-3 mb-8 reveal" id="gallery-filters">
+      <button class="gallery-filter-btn active px-5 py-2.5 rounded-full text-xs md:text-sm font-semibold transition-all duration-300 bg-primary text-white shadow-lg shadow-primary/30" data-filter="all">
+        <i class="fa fa-border-all mr-1.5"></i> All Projects (<span id="count-all">75</span>)
+      </button>
+      <button class="gallery-filter-btn px-5 py-2.5 rounded-full text-xs md:text-sm font-semibold transition-all duration-300 bg-dark-2 text-gray-300 hover:text-white hover:bg-dark-3 border border-gray-700/50" data-filter="photo">
+        <i class="fa fa-camera mr-1.5 text-primary"></i> Photos (<span id="count-photo">50</span>)
+      </button>
+      <button class="gallery-filter-btn px-5 py-2.5 rounded-full text-xs md:text-sm font-semibold transition-all duration-300 bg-dark-2 text-gray-300 hover:text-white hover:bg-dark-3 border border-gray-700/50" data-filter="video">
+        <i class="fa fa-circle-play mr-1.5 text-red-500"></i> Videos (<span id="count-video">25</span>)
+      </button>
+      <button class="gallery-filter-btn px-5 py-2.5 rounded-full text-xs md:text-sm font-semibold transition-all duration-300 bg-dark-2 text-gray-300 hover:text-white hover:bg-dark-3 border border-gray-700/50" data-filter="roof">
+        <i class="fa fa-house-chimney mr-1.5 text-primary"></i> Roof & Terrace
+      </button>
+      <button class="gallery-filter-btn px-5 py-2.5 rounded-full text-xs md:text-sm font-semibold transition-all duration-300 bg-dark-2 text-gray-300 hover:text-white hover:bg-dark-3 border border-gray-700/50" data-filter="wall">
+        <i class="fa fa-layer-group mr-1.5 text-primary"></i> Wall Waterproofing
+      </button>
+      <button class="gallery-filter-btn px-5 py-2.5 rounded-full text-xs md:text-sm font-semibold transition-all duration-300 bg-dark-2 text-gray-300 hover:text-white hover:bg-dark-3 border border-gray-700/50" data-filter="basement">
+        <i class="fa fa-stairs mr-1.5 text-primary"></i> Basement & Bathroom
+      </button>
+    </div>
+
+    <!-- Media Count & Info Bar -->
+    <div class="flex items-center justify-between text-xs md:text-sm text-gray-400 mb-6 px-1">
+      <div>
+        Showing <span id="showing-count" class="font-bold text-white">12</span> of <span id="total-count" class="font-bold text-primary">75</span> items
+      </div>
+      <div class="text-gray-400 italic hidden sm:flex items-center gap-1.5">
+        <i class="fa fa-circle-info text-primary"></i> Click any item to view full-screen with video controls
+      </div>
+    </div>
+
+    <!-- Gallery Items Grid -->
+    <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-6 min-h-[300px]">
+      <!-- Dynamically rendered via JS -->
+    </div>
+
+    <!-- Load More Button -->
+    <div class="text-center mt-10" id="load-more-container">
+      <button id="load-more-btn" class="inline-flex items-center gap-3 bg-dark-2 border border-gray-700 hover:border-primary text-white hover:text-primary px-8 py-4 rounded-xl font-bold transition-all shadow-lg hover:shadow-primary/20">
+        <span>Load More Works</span>
+        <i class="fa fa-chevron-down text-primary"></i>
+      </button>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS SECTION ============ -->
+<section id="testimonials" class="py-16 md:py-24 bg-dark-2">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-12 reveal">
+      <div class="section-badge mb-4 mx-auto inline-flex">Testimonials</div>
+      <h2 class="font-heading text-3xl md:text-4xl lg:text-5xl font-black text-white mb-4">
+        What Our Clients <span class="text-primary">Say</span>
+      </h2>
+      <div class="flex items-center justify-center gap-2 mt-4">
+        <div class="flex gap-1">
+          <i class="fa fa-star text-yellow-400"></i><i class="fa fa-star text-yellow-400"></i>
+          <i class="fa fa-star text-yellow-400"></i><i class="fa fa-star text-yellow-400"></i>
+          <i class="fa fa-star text-yellow-400"></i>
+        </div>
+        <span class="text-white font-bold">4.9/5</span>
+        <span class="text-gray-400 text-sm">– 200+ Google Reviews</span>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <!-- Testimonial 1 -->
+      <div class="bg-dark border border-gray-700/50 rounded-2xl p-6 reveal hover:border-primary/40 transition-colors">
+        <div class="flex gap-1 mb-4">
+          <i class="fa fa-star text-yellow-400 text-sm"></i><i class="fa fa-star text-yellow-400 text-sm"></i>
+          <i class="fa fa-star text-yellow-400 text-sm"></i><i class="fa fa-star text-yellow-400 text-sm"></i>
+          <i class="fa fa-star text-yellow-400 text-sm"></i>
+        </div>
+        <p class="text-gray-300 text-sm leading-relaxed mb-5 italic">"Excellent waterproofing work on my terrace. No more leakage after the monsoon. The team was professional, punctual, and cleaned up after the work. Highly recommended!"</p>
+        <div class="flex items-center gap-3">
+          <img src="avatar_rajesh.jpg" alt="Rajesh Kumar" class="w-10 h-10 rounded-full object-cover border border-gray-700" />
+          <div>
+            <div class="font-semibold text-white text-sm">Rajesh Kumar</div>
+            <div class="text-gray-500 text-xs">Mohali, Punjab</div>
+          </div>
+          <div class="ml-auto">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google" class="w-5 h-5 opacity-70" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Testimonial 2 -->
+      <div class="bg-dark border border-gray-700/50 rounded-2xl p-6 reveal hover:border-primary/40 transition-colors">
+        <div class="flex gap-1 mb-4">
+          <i class="fa fa-star text-yellow-400 text-sm"></i><i class="fa fa-star text-yellow-400 text-sm"></i>
+          <i class="fa fa-star text-yellow-400 text-sm"></i><i class="fa fa-star text-yellow-400 text-sm"></i>
+          <i class="fa fa-star text-yellow-400 text-sm"></i>
+        </div>
+        <p class="text-gray-300 text-sm leading-relaxed mb-5 italic">"Got my roof and two bathrooms waterproofed. The quality of work is outstanding and the price was very reasonable. They gave a 5-year warranty too. Very satisfied!"</p>
+        <div class="flex items-center gap-3">
+          <img src="avatar_simran.jpg" alt="Simran Kaur" class="w-10 h-10 rounded-full object-cover border border-gray-700" />
+          <div>
+            <div class="font-semibold text-white text-sm">Simran Kaur</div>
+            <div class="text-gray-500 text-xs">Zirakpur, Punjab</div>
+          </div>
+          <div class="ml-auto">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google" class="w-5 h-5 opacity-70" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Testimonial 3 -->
+      <div class="bg-dark border border-gray-700/50 rounded-2xl p-6 reveal hover:border-primary/40 transition-colors">
+        <div class="flex gap-1 mb-4">
+          <i class="fa fa-star text-yellow-400 text-sm"></i><i class="fa fa-star text-yellow-400 text-sm"></i>
+          <i class="fa fa-star text-yellow-400 text-sm"></i><i class="fa fa-star text-yellow-400 text-sm"></i>
+          <i class="fa fa-star text-yellow-400 text-sm"></i>
+        </div>
+        <p class="text-gray-300 text-sm leading-relaxed mb-5 italic">"My basement had severe water seepage problem. Drop Fixit Waterproofing solved it completely. The team was knowledgeable and explained every step of the process. Excellent service!"</p>
+        <div class="flex items-center gap-3">
+          <img src="avatar_amandeep.jpg" alt="Amandeep Singh" class="w-10 h-10 rounded-full object-cover border border-gray-700" />
+          <div>
+            <div class="font-semibold text-white text-sm">Amandeep Singh</div>
+            <div class="text-gray-500 text-xs">Chandigarh, Punjab</div>
+          </div>
+          <div class="ml-auto">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google" class="w-5 h-5 opacity-70" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Testimonial 4 -->
+      <div class="bg-dark border border-gray-700/50 rounded-2xl p-6 reveal hover:border-primary/40 transition-colors">
+        <div class="flex gap-1 mb-4">
+          <i class="fa fa-star text-yellow-400 text-sm"></i><i class="fa fa-star text-yellow-400 text-sm"></i>
+          <i class="fa fa-star text-yellow-400 text-sm"></i><i class="fa fa-star text-yellow-400 text-sm"></i>
+          <i class="fa fa-star text-yellow-400 text-sm"></i>
+        </div>
+        <p class="text-gray-300 text-sm leading-relaxed mb-5 italic">"Quick response, on-time work, and professional team. The roof waterproofing job was completed within 2 days. My kitchen ceiling no longer has water stains. Worth every penny!"</p>
+        <div class="flex items-center gap-3">
+          <img src="avatar_priya.jpg" alt="Priya Sharma" class="w-10 h-10 rounded-full object-cover border border-gray-700" />
+          <div>
+            <div class="font-semibold text-white text-sm">Priya Sharma</div>
+            <div class="text-gray-500 text-xs">Kharar, Punjab</div>
+          </div>
+          <div class="ml-auto">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google" class="w-5 h-5 opacity-70" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Testimonial 5 -->
+      <div class="bg-dark border border-gray-700/50 rounded-2xl p-6 reveal hover:border-primary/40 transition-colors">
+        <div class="flex gap-1 mb-4">
+          <i class="fa fa-star text-yellow-400 text-sm"></i><i class="fa fa-star text-yellow-400 text-sm"></i>
+          <i class="fa fa-star text-yellow-400 text-sm"></i><i class="fa fa-star text-yellow-400 text-sm"></i>
+          <i class="fa fa-star-half-stroke text-yellow-400 text-sm"></i>
+        </div>
+        <p class="text-gray-300 text-sm leading-relaxed mb-5 italic">"Used them for terrace and water tank waterproofing. Competitive pricing and good quality. The team was courteous. Will use again for wall waterproofing next season."</p>
+        <div class="flex items-center gap-3">
+          <img src="avatar_vikram.jpg" alt="Vikram Bhatia" class="w-10 h-10 rounded-full object-cover border border-gray-700" />
+          <div>
+            <div class="font-semibold text-white text-sm">Vikram Bhatia</div>
+            <div class="text-gray-500 text-xs">Dera Bassi, Punjab</div>
+          </div>
+          <div class="ml-auto">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google" class="w-5 h-5 opacity-70" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Testimonial 6 -->
+      <div class="bg-dark border border-gray-700/50 rounded-2xl p-6 reveal hover:border-primary/40 transition-colors">
+        <div class="flex gap-1 mb-4">
+          <i class="fa fa-star text-yellow-400 text-sm"></i><i class="fa fa-star text-yellow-400 text-sm"></i>
+          <i class="fa fa-star text-yellow-400 text-sm"></i><i class="fa fa-star text-yellow-400 text-sm"></i>
+          <i class="fa fa-star text-yellow-400 text-sm"></i>
+        </div>
+        <p class="text-gray-300 text-sm leading-relaxed mb-5 italic">"Best waterproofing service in Zirakpur & Dera Bassi! They fixed 10-year-old leakage issues in our commercial building. Work was done efficiently and the written warranty gives peace of mind."</p>
+        <div class="flex items-center gap-3">
+          <img src="avatar_gurpreet.jpg" alt="Gurpreet Sandhu" class="w-10 h-10 rounded-full object-cover border border-gray-700" />
+          <div>
+            <div class="font-semibold text-white text-sm">Gurpreet Sandhu</div>
+            <div class="text-gray-500 text-xs">Mohali, Punjab</div>
+          </div>
+          <div class="ml-auto">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google" class="w-5 h-5 opacity-70" />
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Google Review CTA -->
+    <div class="text-center mt-10 reveal">
+      <a href="https://maps.app.goo.gl/ZVuL7nAPqfJdk6cV6" target="_blank"
+        class="inline-flex items-center gap-3 bg-dark border border-gray-600 hover:border-primary text-white hover:text-primary px-8 py-4 rounded-xl font-semibold transition-all">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google" class="w-5 h-5" />
+        View All Google Reviews
+        <i class="fa fa-arrow-right text-xs"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA BANNER ============ -->
+<section class="cta-gradient py-14 md:py-20">
+  <div class="max-w-4xl mx-auto px-4 text-center reveal">
+    <h2 class="font-heading text-3xl md:text-4xl lg:text-5xl font-black text-white mb-4">
+      Stop the Leaks Today!
+    </h2>
+    <p class="text-white/80 text-base md:text-lg mb-8 max-w-2xl mx-auto">
+      Don't let water damage ruin your property. Call us now for a FREE site inspection and get a no-obligation quote within 24 hours.
+    </p>
+    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+      <a href="tel:09878669829"
+        class="bg-white text-primary hover:bg-gray-100 px-8 py-4 rounded-xl font-bold text-lg transition-all transform hover:scale-105 flex items-center justify-center gap-3 shadow-2xl">
+        <i class="fa fa-phone animate-pulse"></i> Call: 09878669829
+      </a>
+      <a href="https://wa.me/919878669829" target="_blank"
+        class="bg-green-500 hover:bg-green-600 text-white px-8 py-4 rounded-xl font-bold text-lg transition-all transform hover:scale-105 flex items-center justify-center gap-3 shadow-2xl">
+        <i class="fab fa-whatsapp"></i> WhatsApp Us
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT SECTION ============ -->
+<section id="contact" class="py-16 md:py-24 bg-dark">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-12 reveal">
+      <div class="section-badge mb-4 mx-auto inline-flex">Contact Us</div>
+      <h2 class="font-heading text-3xl md:text-4xl lg:text-5xl font-black text-white mb-4">
+        Get in <span class="text-primary">Touch</span>
+      </h2>
+      <p class="text-gray-400 max-w-xl mx-auto">Ready to waterproof your property? Reach out today for a free consultation and estimate.</p>
+    </div>
+
+    <div class="grid lg:grid-cols-2 gap-10 lg:gap-16">
+      <!-- Contact Info -->
+      <div class="space-y-6 reveal">
+        <div class="flex items-start gap-4 bg-dark-2 rounded-2xl p-5 border border-gray-700/40">
+          <div class="w-12 h-12 bg-primary rounded-xl flex items-center justify-center flex-shrink-0">
+            <i class="fa fa-location-dot text-white"></i>
+          </div>
+          <div>
+            <h4 class="font-heading font-bold text-white mb-1">Our Location</h4>
+            <p class="text-gray-400 text-sm">Shop No.1, VPO Bhankharpur,<br />near Zirakpur, Dera Bassi, Punjab 140201</p>
+            <a href="https://maps.app.goo.gl/ZVuL7nAPqfJdk6cV6" target="_blank" class="text-primary text-xs font-semibold mt-1 inline-flex items-center gap-1 hover:underline">
+              Get Directions <i class="fa fa-arrow-right text-xs"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="flex items-start gap-4 bg-dark-2 rounded-2xl p-5 border border-gray-700/40">
+          <div class="w-12 h-12 bg-primary rounded-xl flex items-center justify-center flex-shrink-0">
+            <i class="fa fa-phone text-white"></i>
+          </div>
+          <div>
+            <h4 class="font-heading font-bold text-white mb-1">Call / WhatsApp</h4>
+            <a href="tel:09878669829" class="text-gray-400 text-sm hover:text-primary transition-colors block">09878669829</a>
+            <a href="https://wa.me/919878669829" target="_blank" class="text-green-400 text-xs font-semibold mt-1 inline-flex items-center gap-1 hover:underline">
+              <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <div class="flex items-start gap-4 bg-dark-2 rounded-2xl p-5 border border-gray-700/40">
+          <div class="w-12 h-12 bg-primary rounded-xl flex items-center justify-center flex-shrink-0">
+            <i class="fa fa-clock text-white"></i>
+          </div>
+          <div>
+            <h4 class="font-heading font-bold text-white mb-2">Working Hours</h4>
+            <div class="space-y-1 text-sm text-gray-400">
+              <div class="flex justify-between gap-6"><span>Mon – Sun</span><span class="text-green-400 font-medium">Open 24 hours</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Map Embed -->
+        <div class="rounded-2xl overflow-hidden border border-gray-700/40 h-52">
+          <iframe
+            src="https://maps.google.com/maps?q=Drop+Fixit+Waterproofing+Bhankharpur+Punjab&t=&z=15&ie=UTF8&iwloc=&output=embed"
+            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade" title="Drop Fixit Waterproofing Location">
+          </iframe>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="bg-dark-2 rounded-3xl p-6 md:p-8 border border-gray-700/50 reveal">
+        <h3 class="font-heading text-2xl font-bold text-white mb-6">Book Free Inspection Now</h3>
+        <form id="contact-form" class="space-y-4">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-gray-400 text-xs font-medium mb-1.5">First Name *</label>
+              <input type="text" id="form-first-name" required placeholder="First name"
+                class="form-input w-full bg-dark border border-gray-700 rounded-xl px-4 py-3 text-white placeholder-gray-500 text-sm transition-all" />
+            </div>
+            <div>
+              <label class="block text-gray-400 text-xs font-medium mb-1.5">Last Name *</label>
+              <input type="text" id="form-last-name" required placeholder="Last name"
+                class="form-input w-full bg-dark border border-gray-700 rounded-xl px-4 py-3 text-white placeholder-gray-500 text-sm transition-all" />
+            </div>
+          </div>
+          
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-gray-400 text-xs font-medium mb-1.5">Phone Number *</label>
+              <input type="tel" id="form-phone" required placeholder="+91 XXXXX XXXXX"
+                class="form-input w-full bg-dark border border-gray-700 rounded-xl px-4 py-3 text-white placeholder-gray-500 text-sm transition-all" />
+            </div>
+            <div>
+              <label class="block text-gray-400 text-xs font-medium mb-1.5">Email Address</label>
+              <input type="email" id="form-email" placeholder="you@example.com"
+                class="form-input w-full bg-dark border border-gray-700 rounded-xl px-4 py-3 text-white placeholder-gray-500 text-sm transition-all" />
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-gray-400 text-xs font-medium mb-1.5">Service Required *</label>
+              <select id="form-service" required class="form-input w-full bg-dark border border-gray-700 rounded-xl px-4 py-3 text-gray-400 text-sm transition-all">
+                <option value="">-- Select a Service --</option>
+                <option>Roof Waterproofing</option>
+                <option>Terrace Waterproofing</option>
+                <option>Wall Waterproofing</option>
+                <option>Basement Waterproofing</option>
+                <option>Bathroom Waterproofing</option>
+                <option>Water Tank Waterproofing</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-gray-400 text-xs font-medium mb-1.5">Property Type</label>
+              <select id="form-property-type" class="form-input w-full bg-dark border border-gray-700 rounded-xl px-4 py-3 text-gray-400 text-sm transition-all">
+                <option value="">-- Select Type --</option>
+                <option>Residential</option>
+                <option>Commercial</option>
+                <option>Industrial</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-gray-400 text-xs font-medium mb-1.5">Additional Details</label>
+            <textarea id="form-details" rows="4" placeholder="Tell us about your waterproofing issue..."
+              class="form-input w-full bg-dark border border-gray-700 rounded-xl px-4 py-3 text-white placeholder-gray-500 text-sm transition-all resize-none"></textarea>
+          </div>
+          <button type="submit"
+            id="submit-btn"
+            class="w-full bg-primary hover:bg-primary-dark text-white py-4 rounded-xl font-bold text-base transition-all transform hover:scale-[1.02] shadow-lg shadow-primary/30 flex items-center justify-center gap-2">
+            <i class="fab fa-whatsapp"></i> Book Free Inspection Now
+          </button>
+          <p class="text-gray-500 text-xs text-center">Form will open WhatsApp to send your request instantly</p>
+        </form>
+        <!-- Success message (hidden) -->
+        <div id="form-success" class="hidden text-center py-8">
+          <div class="w-16 h-16 bg-green-500/20 rounded-full flex items-center justify-center mx-auto mb-4">
+            <i class="fa fa-check text-green-400 text-2xl"></i>
+          </div>
+          <h3 class="font-heading font-bold text-white text-xl mb-2">Request Sent!</h3>
+          <p class="text-gray-400 text-sm">Thank you! We'll call you back within 2 hours.</p>
+          <a href="https://wa.me/919878669829" target="_blank" class="mt-4 inline-flex items-center gap-2 bg-green-600 text-white px-6 py-3 rounded-xl font-semibold text-sm">
+            <i class="fab fa-whatsapp"></i> Also WhatsApp Us
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="bg-dark-2 border-t border-gray-800 pt-14 pb-0">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-10">
+
+      <!-- Brand -->
+      <div class="lg:col-span-1">
+        <div class="flex items-center gap-3 mb-4">
+          <div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center">
+            <i class="fa fa-home text-white text-lg"></i>
+          </div>
+          <div>
+            <div class="font-heading font-black text-white text-lg leading-tight">Drop Fixit</div>
+            <div class="font-heading font-black text-primary text-lg leading-tight">Waterproofing</div>
+          </div>
+        </div>
+        <p class="text-gray-400 text-sm leading-relaxed mb-5">
+          Punjab's trusted waterproofing experts. Protecting homes and businesses since 2014 with quality, integrity, and guaranteed results.
+        </p>
+        <div class="flex gap-3">
+          <a href="#" class="w-9 h-9 bg-dark-3 hover:bg-primary rounded-lg flex items-center justify-center text-gray-400 hover:text-white transition-all text-sm">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a href="#" class="w-9 h-9 bg-dark-3 hover:bg-primary rounded-lg flex items-center justify-center text-gray-400 hover:text-white transition-all text-sm">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="https://wa.me/919878669829" class="w-9 h-9 bg-dark-3 hover:bg-green-600 rounded-lg flex items-center justify-center text-gray-400 hover:text-white transition-all text-sm">
+            <i class="fab fa-whatsapp"></i>
+          </a>
+          <a href="https://maps.app.goo.gl/ZVuL7nAPqfJdk6cV6" target="_blank" class="w-9 h-9 bg-dark-3 hover:bg-primary rounded-lg flex items-center justify-center text-gray-400 hover:text-white transition-all text-sm">
+            <i class="fab fa-google"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Services -->
+      <div>
+        <h4 class="font-heading font-bold text-white mb-4">Our Services</h4>
+        <ul class="space-y-2.5">
+          <li><a href="#services" class="text-gray-400 hover:text-primary text-sm transition-colors flex items-center gap-2"><i class="fa fa-chevron-right text-primary text-xs"></i> Roof Waterproofing</a></li>
+          <li><a href="#services" class="text-gray-400 hover:text-primary text-sm transition-colors flex items-center gap-2"><i class="fa fa-chevron-right text-primary text-xs"></i> Terrace Waterproofing</a></li>
+          <li><a href="#services" class="text-gray-400 hover:text-primary text-sm transition-colors flex items-center gap-2"><i class="fa fa-chevron-right text-primary text-xs"></i> Wall Waterproofing</a></li>
+          <li><a href="#services" class="text-gray-400 hover:text-primary text-sm transition-colors flex items-center gap-2"><i class="fa fa-chevron-right text-primary text-xs"></i> Basement Waterproofing</a></li>
+          <li><a href="#services" class="text-gray-400 hover:text-primary text-sm transition-colors flex items-center gap-2"><i class="fa fa-chevron-right text-primary text-xs"></i> Bathroom Waterproofing</a></li>
+          <li><a href="#services" class="text-gray-400 hover:text-primary text-sm transition-colors flex items-center gap-2"><i class="fa fa-chevron-right text-primary text-xs"></i> Water Tank Waterproofing</a></li>
+        </ul>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <h4 class="font-heading font-bold text-white mb-4">Quick Links</h4>
+        <ul class="space-y-2.5">
+          <li><a href="#home" class="text-gray-400 hover:text-primary text-sm transition-colors flex items-center gap-2"><i class="fa fa-chevron-right text-primary text-xs"></i> Home</a></li>
+          <li><a href="#about" class="text-gray-400 hover:text-primary text-sm transition-colors flex items-center gap-2"><i class="fa fa-chevron-right text-primary text-xs"></i> About Us</a></li>
+          <li><a href="#process" class="text-gray-400 hover:text-primary text-sm transition-colors flex items-center gap-2"><i class="fa fa-chevron-right text-primary text-xs"></i> Our Process</a></li>
+          <li><a href="#gallery" class="text-gray-400 hover:text-primary text-sm transition-colors flex items-center gap-2"><i class="fa fa-chevron-right text-primary text-xs"></i> Gallery</a></li>
+          <li><a href="#testimonials" class="text-gray-400 hover:text-primary text-sm transition-colors flex items-center gap-2"><i class="fa fa-chevron-right text-primary text-xs"></i> Testimonials</a></li>
+          <li><a href="#contact" class="text-gray-400 hover:text-primary text-sm transition-colors flex items-center gap-2"><i class="fa fa-chevron-right text-primary text-xs"></i> Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <h4 class="font-heading font-bold text-white mb-4">Contact Info</h4>
+        <ul class="space-y-4">
+          <li class="flex items-start gap-3 text-sm text-gray-400">
+            <i class="fa fa-location-dot text-primary mt-0.5"></i>
+            <span>Shop No.1, VPO Bhankharpur, near Zirakpur, Dera Bassi, Punjab 140201</span>
+          </li>
+          <li>
+            <a href="tel:09878669829" class="flex items-center gap-3 text-sm text-gray-400 hover:text-primary transition-colors">
+              <i class="fa fa-phone text-primary"></i> 09878669829
+            </a>
+          </li>
+          <li>
+            <a href="https://wa.me/919878669829" class="flex items-center gap-3 text-sm text-gray-400 hover:text-green-400 transition-colors">
+              <i class="fab fa-whatsapp text-green-400"></i> WhatsApp: 09878669829
+            </a>
+          </li>
+          <li class="flex items-center gap-3 text-sm text-gray-400">
+            <i class="fa fa-clock text-primary"></i> Open 24 hours
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="border-t border-gray-800 pt-5 pb-4 flex flex-col gap-3 text-sm text-gray-500">
+      <!-- Top row: copyright & tagline -->
+      <div class="flex flex-col sm:flex-row justify-between items-center gap-2">
+        <p>© 2026 Drop Fixit Waterproofing. All Rights Reserved.</p>
+        <p class="flex items-center gap-1">Crafted with care for a leak-free India.</p>
+      </div>
+      <!-- Designer credit row -->
+      <div class="border-t border-gray-800/60 pt-3 flex items-center justify-center gap-2">
+        <i class="fa fa-code text-primary text-xs"></i>
+        <span class="text-gray-400 text-xs sm:text-sm">Designed &amp; Developed by</span>
+        <a href="https://truegridleaf.com" target="_blank" rel="noopener noreferrer"
+          class="font-semibold text-primary hover:text-primary-light transition-colors duration-200 text-xs sm:text-sm underline underline-offset-2 decoration-primary/40 hover:decoration-primary">
+          Truegridleaf.com
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ FLOATING WHATSAPP ============ -->
+<a href="https://wa.me/919878669829" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+  <div class="w-14 h-14 bg-green-500 rounded-full flex items-center justify-center shadow-2xl shadow-green-500/40 hover:bg-green-600 transition-colors">
+    <i class="fab fa-whatsapp text-white text-2xl"></i>
+  </div>
+  <div class="absolute -top-1 -right-1 w-4 h-4 bg-red-500 rounded-full flex items-center justify-center text-white text-xs font-bold animate-pulse">1</div>
+</a>
+
+<!-- ============ MOBILE STICKY CALL BUTTON ============ -->
+<div class="sticky-call lg:hidden">
+  <div class="grid grid-cols-2 shadow-2xl">
+    <a href="tel:09878669829" class="bg-primary text-white py-4 flex items-center justify-center gap-2 font-bold text-sm">
+      <i class="fa fa-phone"></i> Call Now
+    </a>
+    <a href="https://wa.me/919878669829" target="_blank" class="bg-green-600 text-white py-4 flex items-center justify-center gap-2 font-bold text-sm">
+      <i class="fab fa-whatsapp"></i> WhatsApp
+    </a>
+  </div>
+</div>
+
+<!-- Bottom padding for mobile sticky bar -->
+<div class="h-14 lg:hidden"></div>
+
+<!-- ============ BACK TO TOP ============ -->
+<button id="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})"
+  class="fixed bottom-24 lg:bottom-8 right-5 w-11 h-11 bg-primary hover:bg-primary-dark text-white rounded-full flex items-center justify-center shadow-lg transition-all z-40"
+  aria-label="Back to top">
+  <i class="fa fa-chevron-up text-sm"></i>
+</button>
+
+<!-- ============ TRUEGRIDLEAF BADGE ============ -->
+<a href="https://truegridleaf.com" target="_blank" rel="noopener noreferrer"
+  id="tgl-badge"
+  title="Website by Truegridleaf.com"
+  class="fixed z-40 bg-dark/95 border border-primary/40 text-gray-300 text-[11px] font-medium py-1.5 px-3 rounded-full backdrop-blur-sm shadow-xl flex items-center gap-1.5 whitespace-nowrap transition-all duration-300 hover:bg-primary/10 hover:border-primary hover:text-primary bottom-[155px] right-5 lg:bottom-8 lg:right-20"
+>
+  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="text-primary flex-shrink-0">
+    <polyline points="16 18 22 12 16 6"></polyline>
+    <polyline points="8 6 2 12 8 18"></polyline>
+  </svg>
+  <span class="text-gray-400">Website by</span><span class="text-primary font-bold">Truegridleaf.com</span>
+</a>
+
+<!-- ============ JAVASCRIPT ============ -->
+<script>
+  // ---- Hamburger Menu ----
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobile-menu');
+  hamburger.addEventListener('click', () => {
+    hamburger.classList.toggle('hamburger-open');
+    mobileMenu.classList.toggle('open');
+  });
+
+  // Close mobile menu when link is clicked
+  document.querySelectorAll('.mobile-nav-link').forEach(link => {
+    link.addEventListener('click', () => {
+      hamburger.classList.remove('hamburger-open');
+      mobileMenu.classList.remove('open');
+    });
+  });
+
+  // ---- Navbar scroll effect ----
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 50) {
+      navbar.classList.add('nav-scrolled');
+    } else {
+      navbar.classList.remove('nav-scrolled');
+    }
+
+    // Back to top button
+    const btn = document.getElementById('back-to-top');
+    if (window.scrollY > 400) {
+      btn.classList.add('show');
+    } else {
+      btn.classList.remove('show');
+    }
+  });
+
+  // ---- Scroll Reveal ----
+  const revealEls = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => {
+          entry.target.classList.add('visible');
+        }, 100);
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  revealEls.forEach(el => observer.observe(el));
+
+  // ---- Counter Animation ----
+  const counters = document.querySelectorAll('.counter-num');
+  const counterObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const el = entry.target;
+        const target = parseInt(el.getAttribute('data-target'));
+        const duration = 2000;
+        const step = target / (duration / 16);
+        let current = 0;
+        const timer = setInterval(() => {
+          current += step;
+          if (current >= target) {
+            current = target;
+            clearInterval(timer);
+          }
+          el.textContent = Math.floor(current) + (target === 98 ? '%' : (target === 5 ? '' : '+'));
+        }, 16);
+        counterObserver.unobserve(el);
+      }
+    });
+  }, { threshold: 0.5 });
+  counters.forEach(c => counterObserver.observe(c));
+
+  // ---- Active Nav Link ----
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-link');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(s => {
+      if (window.scrollY >= s.offsetTop - 120) current = s.getAttribute('id');
+    });
+    navLinks.forEach(link => {
+      link.classList.remove('nav-link-active');
+      if (link.getAttribute('href') === '#' + current) {
+        link.classList.add('nav-link-active');
+      }
+    });
+  });
+
+  // ---- Form Submit ----
+  document.getElementById('contact-form').addEventListener('submit', function(e) {
+    e.preventDefault();
+    const btn = document.getElementById('submit-btn');
+    btn.innerHTML = '<i class="fa fa-spinner fa-spin"></i> Redirecting to WhatsApp...';
+    btn.disabled = true;
+
+    const firstName = document.getElementById('form-first-name').value;
+    const lastName = document.getElementById('form-last-name').value;
+    const phone = document.getElementById('form-phone').value;
+    const email = document.getElementById('form-email').value || 'N/A';
+    const service = document.getElementById('form-service').value;
+    const propertyType = document.getElementById('form-property-type').value || 'N/A';
+    const details = document.getElementById('form-details').value || 'N/A';
+
+    const message = `Hello Drop Fixit Waterproofing, I would like to Book a Free Inspection.\n\n` +
+      `*First Name:* ${firstName}\n` +
+      `*Last Name:* ${lastName}\n` +
+      `*Phone Number:* ${phone}\n` +
+      `*Email Address:* ${email}\n` +
+      `*Service Required:* ${service}\n` +
+      `*Property Type:* ${propertyType}\n` +
+      `*Additional Details:* ${details}`;
+
+    const whatsappUrl = `https://wa.me/919878669829?text=${encodeURIComponent(message)}`;
+    
+    setTimeout(() => {
+      window.open(whatsappUrl, '_blank');
+      this.style.display = 'none';
+      document.getElementById('form-success').classList.remove('hidden');
+    }, 1000);
+  });
+
+  document.getElementById('hero-form').addEventListener('submit', function(e) {
+    e.preventDefault();
+    const btn = this.querySelector('button[type="submit"]');
+    btn.innerHTML = '<i class="fa fa-check"></i> Request Sent! We\'ll call you soon.';
+    btn.style.background = '#16a34a';
+    setTimeout(() => {
+      btn.innerHTML = 'Get Free Estimate <i class="fa fa-arrow-right ml-2"></i>';
+      btn.style.background = '';
+      this.reset();
+    }, 3000);
+  });
+</script>
+
+<!-- ============ FULLSCREEN GALLERY LIGHTBOX MODAL ============ -->
+<div id="gallery-lightbox" class="fixed inset-0 z-[100] bg-black/95 backdrop-blur-md hidden flex flex-col justify-between p-4 md:p-6 transition-all duration-300">
+  <!-- Top Control Bar -->
+  <div class="flex items-center justify-between text-white border-b border-gray-800 pb-3 max-w-7xl mx-auto w-full">
+    <div class="flex items-center gap-3">
+      <span id="lightbox-badge" class="px-3 py-1 rounded-full text-xs font-bold uppercase bg-primary text-white tracking-wider">Photo</span>
+      <span id="lightbox-index" class="text-xs text-gray-400 font-medium">Item 1 of 75</span>
+    </div>
+    <div class="flex items-center gap-2">
+      <span class="text-xs text-gray-500 hidden sm:inline-block">Use Arrow Keys ← → or ESC to close</span>
+      <button id="lightbox-close" class="w-10 h-10 rounded-full bg-dark-3 hover:bg-red-600 text-white flex items-center justify-center transition-colors text-lg shadow-lg" aria-label="Close modal">
+        <i class="fa fa-xmark"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- Main Media Wrapper -->
+  <div class="relative flex-1 flex items-center justify-center my-3 overflow-hidden">
+    <!-- Prev Button -->
+    <button id="lightbox-prev" class="absolute left-2 md:left-8 z-20 w-12 h-12 rounded-full bg-dark-2/90 border border-gray-700 hover:border-primary text-white flex items-center justify-center transition-all hover:scale-110 shadow-2xl" aria-label="Previous">
+      <i class="fa fa-chevron-left text-lg"></i>
+    </button>
+
+    <!-- Media Container -->
+    <div class="max-w-5xl w-full max-h-[72vh] flex items-center justify-center rounded-2xl overflow-hidden shadow-2xl border border-gray-800 bg-black relative group">
+      <!-- Image Display -->
+      <img id="lightbox-img" src="" alt="Project Preview" class="max-w-full max-h-[72vh] object-contain hidden" />
+      
+      <!-- Video Display -->
+      <video id="lightbox-video" controls class="max-w-full max-h-[72vh] w-full hidden">
+        <source id="lightbox-video-src" src="" type="video/mp4">
+        Your browser does not support video playback.
+      </video>
+    </div>
+
+    <!-- Next Button -->
+    <button id="lightbox-next" class="absolute right-2 md:right-8 z-20 w-12 h-12 rounded-full bg-dark-2/90 border border-gray-700 hover:border-primary text-white flex items-center justify-center transition-all hover:scale-110 shadow-2xl" aria-label="Next">
+      <i class="fa fa-chevron-right text-lg"></i>
+    </button>
+  </div>
+
+  <!-- Bottom Caption & Info -->
+  <div class="bg-dark-2/95 border border-gray-700/60 rounded-2xl p-4 max-w-2xl mx-auto text-center w-full shadow-2xl">
+    <h4 id="lightbox-title" class="font-heading font-bold text-white text-base md:text-lg mb-1">Project Title</h4>
+    <div class="flex items-center justify-center gap-4 text-xs md:text-sm text-gray-400">
+      <span class="flex items-center gap-1.5"><i class="fa fa-location-dot text-primary"></i> <span id="lightbox-location">Location</span></span>
+      <span id="lightbox-cat-label" class="bg-dark-3 px-2.5 py-0.5 rounded text-gray-300 capitalize text-xs">Category</span>
+    </div>
+  </div>
+</div>
+
+<!-- ============ GALLERY JAVASCRIPT SYSTEM ============ -->
+<script>
+  // =========================================================================
+  // 70+ PHOTOS & VIDEOS GALLERY DATA COLLECTION
+  // You can easily paste/add your 70+ images & videos here!
+  // =========================================================================
+  // =========================================================================
+  // REAL PROJECT PHOTOS & VIDEOS – Drop Fixit Waterproofing
+  // =========================================================================
+  const galleryData = [
+    { id: 1, type: 'photo', category: 'roof', title: 'Waterproofing Project 1', location: 'Zirakpur, Punjab', src: 'imgi_100_AHRPTWlgi8soTm7XmdzRoBSpnAw8g6d7CNlpLMsW1IO0DrR-sR6yHUvWGagqvyWgNYiXtWK6ol6Gj6xgnerVTR7m3lmzidte_JOLXKW8.jpg', thumb: 'imgi_100_AHRPTWlgi8soTm7XmdzRoBSpnAw8g6d7CNlpLMsW1IO0DrR-sR6yHUvWGagqvyWgNYiXtWK6ol6Gj6xgnerVTR7m3lmzidte_JOLXKW8.jpg' },
+    { id: 2, type: 'photo', category: 'wall', title: 'Waterproofing Project 2', location: 'Dera Bassi, Punjab', src: 'imgi_105_AHRPTWnXnwvadQQc9_Q_TAgjz23VSBmTNCW-zesQWmXUXuNELbgZy3S0bUzDgBu0_iZj1HQLou0ZfgyeeTK7_r673Dk6WninI2Q_bn9u.jpg', thumb: 'imgi_105_AHRPTWnXnwvadQQc9_Q_TAgjz23VSBmTNCW-zesQWmXUXuNELbgZy3S0bUzDgBu0_iZj1HQLou0ZfgyeeTK7_r673Dk6WninI2Q_bn9u.jpg' },
+    { id: 3, type: 'photo', category: 'basement', title: 'Waterproofing Project 3', location: 'Chandigarh', src: 'imgi_106_AHRPTWnXnwvadQQc9_Q_TAgjz23VSBmTNCW-zesQWmXUXuNELbgZy3S0bUzDgBu0_iZj1HQLou0ZfgyeeTK7_r673Dk6WninI2Q_bn9u.jpg', thumb: 'imgi_106_AHRPTWnXnwvadQQc9_Q_TAgjz23VSBmTNCW-zesQWmXUXuNELbgZy3S0bUzDgBu0_iZj1HQLou0ZfgyeeTK7_r673Dk6WninI2Q_bn9u.jpg' },
+    { id: 4, type: 'photo', category: 'basement', title: 'Waterproofing Project 4', location: 'Mohali, Punjab', src: 'imgi_136_AHRPTWl_igBBtYHqy_c8kY3D9Kx73H7rTg7MW57jDHCQYWtJpEWnXbEio42IcwjYB52uHp3IjgmSuK2aW4STR1t6LuPMNQW3b7Ittx62.jpg', thumb: 'imgi_136_AHRPTWl_igBBtYHqy_c8kY3D9Kx73H7rTg7MW57jDHCQYWtJpEWnXbEio42IcwjYB52uHp3IjgmSuK2aW4STR1t6LuPMNQW3b7Ittx62.jpg' },
+    { id: 5, type: 'photo', category: 'roof', title: 'Waterproofing Project 5', location: 'Panchkula', src: 'imgi_140_AHRPTWlEdoidI0z-32sSMX18mLmvZhySW-DvUYf-ZAbxFg0j8aj-vTtCJYURchOOAN49R0gaxCGRkQkx-AEv-oKLReFeEOFYz1LShoxr.jpg', thumb: 'imgi_140_AHRPTWlEdoidI0z-32sSMX18mLmvZhySW-DvUYf-ZAbxFg0j8aj-vTtCJYURchOOAN49R0gaxCGRkQkx-AEv-oKLReFeEOFYz1LShoxr.jpg' },
+    { id: 6, type: 'photo', category: 'wall', title: 'Waterproofing Project 6', location: 'Bhankharpur, Punjab', src: 'imgi_175_AHRPTWkMuvuR3AQ1r8KNQfTFqgbXsvrIgGW4ufNrnrd-_ejp4_7EbhuOmYRxg-MsCIS1Bc8ZS_e16hlvN-XJST73TbuTNmk05oEoIkKu.jpg', thumb: 'imgi_175_AHRPTWkMuvuR3AQ1r8KNQfTFqgbXsvrIgGW4ufNrnrd-_ejp4_7EbhuOmYRxg-MsCIS1Bc8ZS_e16hlvN-XJST73TbuTNmk05oEoIkKu.jpg' },
+    { id: 7, type: 'photo', category: 'basement', title: 'Waterproofing Project 7', location: 'Zirakpur, Punjab', src: 'imgi_176_AHRPTWkMuvuR3AQ1r8KNQfTFqgbXsvrIgGW4ufNrnrd-_ejp4_7EbhuOmYRxg-MsCIS1Bc8ZS_e16hlvN-XJST73TbuTNmk05oEoIkKu.jpg', thumb: 'imgi_176_AHRPTWkMuvuR3AQ1r8KNQfTFqgbXsvrIgGW4ufNrnrd-_ejp4_7EbhuOmYRxg-MsCIS1Bc8ZS_e16hlvN-XJST73TbuTNmk05oEoIkKu.jpg' },
+    { id: 8, type: 'photo', category: 'basement', title: 'Waterproofing Project 8', location: 'Dera Bassi, Punjab', src: 'imgi_215_AHRPTWlu2jO_WbjhuJSBxwALTQAhsswQZ2a2LxkxplCDBD0Taqq3mkjGQrKvOago_WCphfMNI3xHLIj27u_fUJ_sGmUCj_Kptj_NoZWH.jpg', thumb: 'imgi_215_AHRPTWlu2jO_WbjhuJSBxwALTQAhsswQZ2a2LxkxplCDBD0Taqq3mkjGQrKvOago_WCphfMNI3xHLIj27u_fUJ_sGmUCj_Kptj_NoZWH.jpg' },
+    { id: 9, type: 'photo', category: 'roof', title: 'Waterproofing Project 9', location: 'Chandigarh', src: 'imgi_216_AHRPTWlu2jO_WbjhuJSBxwALTQAhsswQZ2a2LxkxplCDBD0Taqq3mkjGQrKvOago_WCphfMNI3xHLIj27u_fUJ_sGmUCj_Kptj_NoZWH.jpg', thumb: 'imgi_216_AHRPTWlu2jO_WbjhuJSBxwALTQAhsswQZ2a2LxkxplCDBD0Taqq3mkjGQrKvOago_WCphfMNI3xHLIj27u_fUJ_sGmUCj_Kptj_NoZWH.jpg' },
+    { id: 10, type: 'photo', category: 'wall', title: 'Waterproofing Project 10', location: 'Mohali, Punjab', src: 'imgi_24_AHRPTWkgb5QOW2T05fOacGPm9s1n6VP3FdZx4oCC1FWYouDfYM7vv_2xInV1G01ulnwJgsW0yIYlEE1QK0sIQ1wroaO9CVmMRrUX8e-5d.jpg', thumb: 'imgi_24_AHRPTWkgb5QOW2T05fOacGPm9s1n6VP3FdZx4oCC1FWYouDfYM7vv_2xInV1G01ulnwJgsW0yIYlEE1QK0sIQ1wroaO9CVmMRrUX8e-5d.jpg' },
+    { id: 11, type: 'photo', category: 'basement', title: 'Waterproofing Project 11', location: 'Panchkula', src: 'imgi_256_AHRPTWknjLg8XWCuAhP6DaII384zJNGfYP9cG8Vi10F5jFVeiJtvnLZORgcNqWzv-phqc6OYR_VEO8uUcAFN5R22NebyhAM5V9z-2v8I.jpg', thumb: 'imgi_256_AHRPTWknjLg8XWCuAhP6DaII384zJNGfYP9cG8Vi10F5jFVeiJtvnLZORgcNqWzv-phqc6OYR_VEO8uUcAFN5R22NebyhAM5V9z-2v8I.jpg' },
+    { id: 12, type: 'photo', category: 'basement', title: 'Waterproofing Project 12', location: 'Bhankharpur, Punjab', src: 'imgi_258_AHRPTWltiOteGcThlBRRehBO4-u7brpUn6tLwnVgJ8EF7StXnciqTEQg8eoYyVw6_1ANASalhG7zlk3laM-EYcDd43BHMQAxJmGt1h54.jpg', thumb: 'imgi_258_AHRPTWltiOteGcThlBRRehBO4-u7brpUn6tLwnVgJ8EF7StXnciqTEQg8eoYyVw6_1ANASalhG7zlk3laM-EYcDd43BHMQAxJmGt1h54.jpg' },
+    { id: 13, type: 'photo', category: 'roof', title: 'Waterproofing Project 13', location: 'Zirakpur, Punjab', src: 'imgi_25_AHRPTWlonuqlJv7TBnocMvyXLKAw01mcOKUJ8I0UcqFqu7n7zSoumISduBi1-CFFVVO3YpJ2bNYa0JA-UlxoFDMGQ-yYi1KMcEHmuES80.jpg', thumb: 'imgi_25_AHRPTWlonuqlJv7TBnocMvyXLKAw01mcOKUJ8I0UcqFqu7n7zSoumISduBi1-CFFVVO3YpJ2bNYa0JA-UlxoFDMGQ-yYi1KMcEHmuES80.jpg' },
+    { id: 14, type: 'photo', category: 'wall', title: 'Waterproofing Project 14', location: 'Dera Bassi, Punjab', src: 'imgi_27_AHRPTWkFAk_aiGQrJF63Fii-q_ERUj80zA7xp066X-eSP5E9-x3mE4c2fOHBWecAiB3l0d-_on7zuil2DNzXVvax5KOqw7UelHbMMruL8.jpg', thumb: 'imgi_27_AHRPTWkFAk_aiGQrJF63Fii-q_ERUj80zA7xp066X-eSP5E9-x3mE4c2fOHBWecAiB3l0d-_on7zuil2DNzXVvax5KOqw7UelHbMMruL8.jpg' },
+    { id: 15, type: 'photo', category: 'basement', title: 'Waterproofing Project 15', location: 'Chandigarh', src: 'imgi_295_AHRPTWl1RAzHZrbjObbhTPZKG805pKV__dsb0jiBzb2pIAWjLHTc1ZGqChBee3zjiQN5k5WTN_mO2D0_Poogko72Clx4zoRhZZjInIf-.jpg', thumb: 'imgi_295_AHRPTWl1RAzHZrbjObbhTPZKG805pKV__dsb0jiBzb2pIAWjLHTc1ZGqChBee3zjiQN5k5WTN_mO2D0_Poogko72Clx4zoRhZZjInIf-.jpg' },
+    { id: 16, type: 'photo', category: 'basement', title: 'Waterproofing Project 16', location: 'Mohali, Punjab', src: 'imgi_296_AHRPTWl1RAzHZrbjObbhTPZKG805pKV__dsb0jiBzb2pIAWjLHTc1ZGqChBee3zjiQN5k5WTN_mO2D0_Poogko72Clx4zoRhZZjInIf-.jpg', thumb: 'imgi_296_AHRPTWl1RAzHZrbjObbhTPZKG805pKV__dsb0jiBzb2pIAWjLHTc1ZGqChBee3zjiQN5k5WTN_mO2D0_Poogko72Clx4zoRhZZjInIf-.jpg' },
+    { id: 17, type: 'photo', category: 'roof', title: 'Waterproofing Project 17', location: 'Panchkula', src: 'imgi_29_unnamed.jpg', thumb: 'imgi_29_unnamed.jpg' },
+    { id: 18, type: 'photo', category: 'wall', title: 'Waterproofing Project 18', location: 'Bhankharpur, Punjab', src: 'imgi_336_AHRPTWnMCoqctwsqCvRWBap99hu6EchF53tbCDdugMeEKaos7tA-KDzBZK1DbT4uF-pq6qesqzEfsHeR4FAA2LTDRccIEzYv3Z-ICaC1.jpg', thumb: 'imgi_336_AHRPTWnMCoqctwsqCvRWBap99hu6EchF53tbCDdugMeEKaos7tA-KDzBZK1DbT4uF-pq6qesqzEfsHeR4FAA2LTDRccIEzYv3Z-ICaC1.jpg' },
+    { id: 19, type: 'photo', category: 'basement', title: 'Waterproofing Project 19', location: 'Zirakpur, Punjab', src: 'imgi_34_AHRPTWm7nDbqdHKFeuw1p5gKee_-J_PHu9V2ch6Y4ejRYGjyWqEIr2hTqYc6bky2_bsEjvpWXaNtIKQ1aDtT9972aFMEKvsVqSIKQJY8B.jpg', thumb: 'imgi_34_AHRPTWm7nDbqdHKFeuw1p5gKee_-J_PHu9V2ch6Y4ejRYGjyWqEIr2hTqYc6bky2_bsEjvpWXaNtIKQ1aDtT9972aFMEKvsVqSIKQJY8B.jpg' },
+    { id: 20, type: 'photo', category: 'basement', title: 'Waterproofing Project 20', location: 'Dera Bassi, Punjab', src: 'imgi_35_AHRPTWmDjWPxlkG7n0Y_BjK4DrWU-sicnO9f55DXYJw7SHceAqjrIKCJDZtFmK38Zw9XAd12Cjzj4nQjZCddb28QR9SRmSb5POV2tGx5x.jpg', thumb: 'imgi_35_AHRPTWmDjWPxlkG7n0Y_BjK4DrWU-sicnO9f55DXYJw7SHceAqjrIKCJDZtFmK38Zw9XAd12Cjzj4nQjZCddb28QR9SRmSb5POV2tGx5x.jpg' },
+    { id: 21, type: 'photo', category: 'roof', title: 'Waterproofing Project 21', location: 'Chandigarh', src: 'imgi_364_AHRPTWkzB3QjrU21MrZd4-38icHK__ib1Xup7yJI_Yi3VzKN1fKfLmsrv27xPSd9T2xD2AaG0lape_Q-17TWX8FUER3OP64gvoPHxXpS.jpg', thumb: 'imgi_364_AHRPTWkzB3QjrU21MrZd4-38icHK__ib1Xup7yJI_Yi3VzKN1fKfLmsrv27xPSd9T2xD2AaG0lape_Q-17TWX8FUER3OP64gvoPHxXpS.jpg' },
+    { id: 22, type: 'photo', category: 'wall', title: 'Waterproofing Project 22', location: 'Mohali, Punjab', src: 'imgi_36_AHRPTWmDjWPxlkG7n0Y_BjK4DrWU-sicnO9f55DXYJw7SHceAqjrIKCJDZtFmK38Zw9XAd12Cjzj4nQjZCddb28QR9SRmSb5POV2tGx5x.jpg', thumb: 'imgi_36_AHRPTWmDjWPxlkG7n0Y_BjK4DrWU-sicnO9f55DXYJw7SHceAqjrIKCJDZtFmK38Zw9XAd12Cjzj4nQjZCddb28QR9SRmSb5POV2tGx5x.jpg' },
+    { id: 23, type: 'photo', category: 'basement', title: 'Waterproofing Project 23', location: 'Panchkula', src: 'imgi_370_AHRPTWlVs0R2KGE8WS3yznxWbHMlRvLBf6Y6t4LVkZWiB7AlE3z8PD489Z5MhZfnVJDmblVs748gf2ysCV9Ns8gTn3IiNwX2KPtZJhhw.jpg', thumb: 'imgi_370_AHRPTWlVs0R2KGE8WS3yznxWbHMlRvLBf6Y6t4LVkZWiB7AlE3z8PD489Z5MhZfnVJDmblVs748gf2ysCV9Ns8gTn3IiNwX2KPtZJhhw.jpg' },
+    { id: 24, type: 'photo', category: 'basement', title: 'Waterproofing Project 24', location: 'Bhankharpur, Punjab', src: 'imgi_37_AHRPTWl00kPZFlciTg0-SfHyA52DpMsLzQFnAGrQWNZofCaf39_rsLK0P22oeRnAZmpVetHzfPzCuhEmloXTEYWgujw70F_dAyEze-B1C.jpg', thumb: 'imgi_37_AHRPTWl00kPZFlciTg0-SfHyA52DpMsLzQFnAGrQWNZofCaf39_rsLK0P22oeRnAZmpVetHzfPzCuhEmloXTEYWgujw70F_dAyEze-B1C.jpg' },
+    { id: 25, type: 'photo', category: 'roof', title: 'Waterproofing Project 25', location: 'Zirakpur, Punjab', src: 'imgi_38_AHRPTWl00kPZFlciTg0-SfHyA52DpMsLzQFnAGrQWNZofCaf39_rsLK0P22oeRnAZmpVetHzfPzCuhEmloXTEYWgujw70F_dAyEze-B1C.jpg', thumb: 'imgi_38_AHRPTWl00kPZFlciTg0-SfHyA52DpMsLzQFnAGrQWNZofCaf39_rsLK0P22oeRnAZmpVetHzfPzCuhEmloXTEYWgujw70F_dAyEze-B1C.jpg' },
+    { id: 26, type: 'photo', category: 'wall', title: 'Waterproofing Project 26', location: 'Dera Bassi, Punjab', src: 'imgi_39_AHRPTWlCl5aIXnZfRmim5FTUAes6Zx4b28aGdLAW3NYNRIgjsa0AJUN1jEFp1YiKYyKMf7N_5QffsaFKDx8MhIyFQYScfhJgIuS1_Xi2W.jpg', thumb: 'imgi_39_AHRPTWlCl5aIXnZfRmim5FTUAes6Zx4b28aGdLAW3NYNRIgjsa0AJUN1jEFp1YiKYyKMf7N_5QffsaFKDx8MhIyFQYScfhJgIuS1_Xi2W.jpg' },
+    { id: 27, type: 'photo', category: 'basement', title: 'Waterproofing Project 27', location: 'Chandigarh', src: 'imgi_40_AHRPTWlCl5aIXnZfRmim5FTUAes6Zx4b28aGdLAW3NYNRIgjsa0AJUN1jEFp1YiKYyKMf7N_5QffsaFKDx8MhIyFQYScfhJgIuS1_Xi2W.jpg', thumb: 'imgi_40_AHRPTWlCl5aIXnZfRmim5FTUAes6Zx4b28aGdLAW3NYNRIgjsa0AJUN1jEFp1YiKYyKMf7N_5QffsaFKDx8MhIyFQYScfhJgIuS1_Xi2W.jpg' },
+    { id: 28, type: 'photo', category: 'basement', title: 'Waterproofing Project 28', location: 'Mohali, Punjab', src: 'imgi_41_AHRPTWnbK5j70L86uiBcaUwuYCowo6WXu-YiT5pVHZ16kF_V99Lxj9_TpLu8cfcCrEJcaK8hurAEpmHoMtJVk3WqET8P9AYOCs15p0--M.jpg', thumb: 'imgi_41_AHRPTWnbK5j70L86uiBcaUwuYCowo6WXu-YiT5pVHZ16kF_V99Lxj9_TpLu8cfcCrEJcaK8hurAEpmHoMtJVk3WqET8P9AYOCs15p0--M.jpg' },
+    { id: 29, type: 'photo', category: 'roof', title: 'Waterproofing Project 29', location: 'Panchkula', src: 'imgi_42_AHRPTWnbK5j70L86uiBcaUwuYCowo6WXu-YiT5pVHZ16kF_V99Lxj9_TpLu8cfcCrEJcaK8hurAEpmHoMtJVk3WqET8P9AYOCs15p0--M.jpg', thumb: 'imgi_42_AHRPTWnbK5j70L86uiBcaUwuYCowo6WXu-YiT5pVHZ16kF_V99Lxj9_TpLu8cfcCrEJcaK8hurAEpmHoMtJVk3WqET8P9AYOCs15p0--M.jpg' },
+    { id: 30, type: 'photo', category: 'wall', title: 'Waterproofing Project 30', location: 'Bhankharpur, Punjab', src: 'imgi_44_AHRPTWkgmD2xQHLtATJWfdXZZOWtV7BUT9_NpexLo8h_NSoX44XNVrRy6IRx_isxC93S8RGY771HlqhGl_7QM-JZyDawKa6W08l1zq0LQ.jpg', thumb: 'imgi_44_AHRPTWkgmD2xQHLtATJWfdXZZOWtV7BUT9_NpexLo8h_NSoX44XNVrRy6IRx_isxC93S8RGY771HlqhGl_7QM-JZyDawKa6W08l1zq0LQ.jpg' },
+    { id: 31, type: 'photo', category: 'basement', title: 'Waterproofing Project 31', location: 'Zirakpur, Punjab', src: 'imgi_45_AHRPTWlxOBTtEeaAOll0FYOxjOiqnB68pFge-a6vIK0VWhDnRuXuXlWhYvo4vLNV3FW41Ew60jWYu0SPVdR2MpjR0K5jF5cANO8Ak4fR0.jpg', thumb: 'imgi_45_AHRPTWlxOBTtEeaAOll0FYOxjOiqnB68pFge-a6vIK0VWhDnRuXuXlWhYvo4vLNV3FW41Ew60jWYu0SPVdR2MpjR0K5jF5cANO8Ak4fR0.jpg' },
+    { id: 32, type: 'photo', category: 'basement', title: 'Waterproofing Project 32', location: 'Dera Bassi, Punjab', src: 'imgi_47_AHRPTWkBGI_5z7McBQEDsXFUjPHDHVSFX8IKW5dxGUaMUZ0V1rm69xN7USN9DL1Exyw3hGPwigf1o5CWMnOSAipG-rOHQITQ7tvcxGRQr.jpg', thumb: 'imgi_47_AHRPTWkBGI_5z7McBQEDsXFUjPHDHVSFX8IKW5dxGUaMUZ0V1rm69xN7USN9DL1Exyw3hGPwigf1o5CWMnOSAipG-rOHQITQ7tvcxGRQr.jpg' },
+    { id: 33, type: 'photo', category: 'roof', title: 'Waterproofing Project 33', location: 'Chandigarh', src: 'imgi_49_AHRPTWk1PTDbu_I6r-l67_CfdYpVoS8XwvjaiM_Fq0a0LyK4Qx0lg8VYTE5RJcFw2dYbk5i9lG1p_5S_74_cSLZqNwKJbmipRjYRDUztr.jpg', thumb: 'imgi_49_AHRPTWk1PTDbu_I6r-l67_CfdYpVoS8XwvjaiM_Fq0a0LyK4Qx0lg8VYTE5RJcFw2dYbk5i9lG1p_5S_74_cSLZqNwKJbmipRjYRDUztr.jpg' },
+    { id: 34, type: 'photo', category: 'wall', title: 'Waterproofing Project 34', location: 'Mohali, Punjab', src: 'imgi_53_AHRPTWndRVG3RGsBKek3EBWdG2tAu_o6JiJUdYdhcJJ9CrXu7vwpnVDtsdP5QvNB3IRsdUHjXg8ncIn1_GQ9QcVQeaqCS0-qYdY6vsmid.jpg', thumb: 'imgi_53_AHRPTWndRVG3RGsBKek3EBWdG2tAu_o6JiJUdYdhcJJ9CrXu7vwpnVDtsdP5QvNB3IRsdUHjXg8ncIn1_GQ9QcVQeaqCS0-qYdY6vsmid.jpg' },
+    { id: 35, type: 'photo', category: 'basement', title: 'Waterproofing Project 35', location: 'Panchkula', src: 'imgi_56_AHRPTWmXHnNL5dzHsm89Pi7b8a0iiCrDabS3J545O-qyAaqX4SsQ2iieDJqXMSlAYCSgb0ry4ZBlPkUKO9GSyFquTPfXI3K66qQPhOSJc.jpg', thumb: 'imgi_56_AHRPTWmXHnNL5dzHsm89Pi7b8a0iiCrDabS3J545O-qyAaqX4SsQ2iieDJqXMSlAYCSgb0ry4ZBlPkUKO9GSyFquTPfXI3K66qQPhOSJc.jpg' },
+    { id: 36, type: 'photo', category: 'basement', title: 'Waterproofing Project 36', location: 'Bhankharpur, Punjab', src: 'imgi_60_AHRPTWkpeQM-Ahx0bo7LD4btMlCoiDdA8sW6j1jQXgQPvb9OrpURE-eknvb1c3j6qlJJEqbTq_xkD9nidN7L_HSFMy36WHn-OYvCT0xPV.jpg', thumb: 'imgi_60_AHRPTWkpeQM-Ahx0bo7LD4btMlCoiDdA8sW6j1jQXgQPvb9OrpURE-eknvb1c3j6qlJJEqbTq_xkD9nidN7L_HSFMy36WHn-OYvCT0xPV.jpg' },
+    { id: 37, type: 'photo', category: 'roof', title: 'Waterproofing Project 37', location: 'Zirakpur, Punjab', src: 'imgi_63_AHRPTWnYyQeOwgIXdV2WtljLWBhpyvo7g2yGeCjwf1MDB24sxplWx__CAEWChDvyx63kFQ8pIWY_BWPdod0FW2poCimyDTa-bzfiHrUzP.jpg', thumb: 'imgi_63_AHRPTWnYyQeOwgIXdV2WtljLWBhpyvo7g2yGeCjwf1MDB24sxplWx__CAEWChDvyx63kFQ8pIWY_BWPdod0FW2poCimyDTa-bzfiHrUzP.jpg' },
+    { id: 38, type: 'photo', category: 'wall', title: 'Waterproofing Project 38', location: 'Dera Bassi, Punjab', src: 'imgi_65_AHRPTWnz1QSIT9ME0gh8BkBtCCzTFrtn-wIslcrWV2lgAdcgKlMfjJ8qZ5CAM5_V43Cwm-xvnJFTEf7fYUgWD_JaPob_H6IooUnyO_hhL.jpg', thumb: 'imgi_65_AHRPTWnz1QSIT9ME0gh8BkBtCCzTFrtn-wIslcrWV2lgAdcgKlMfjJ8qZ5CAM5_V43Cwm-xvnJFTEf7fYUgWD_JaPob_H6IooUnyO_hhL.jpg' },
+    { id: 39, type: 'photo', category: 'basement', title: 'Waterproofing Project 39', location: 'Chandigarh', src: 'imgi_69_AHRPTWmXN-SrUCbib-D06xgSNpRf_9Nv28XxFMfAwTMEk9Fxg2KlzqBjLEIbwihpQbr2xUOmT5mbmZ8SvrDNn0vziLgXc85Sx0_xykVyY.jpg', thumb: 'imgi_69_AHRPTWmXN-SrUCbib-D06xgSNpRf_9Nv28XxFMfAwTMEk9Fxg2KlzqBjLEIbwihpQbr2xUOmT5mbmZ8SvrDNn0vziLgXc85Sx0_xykVyY.jpg' },
+    { id: 40, type: 'photo', category: 'basement', title: 'Waterproofing Project 40', location: 'Mohali, Punjab', src: 'imgi_72_AHRPTWmyQzgxNaC0z7gJEEtCsxQyWCQSXCsoZ0p6KGicPMhJ6PfJsOyf84F1yzG0wUnE0LzKEXGIvmJ8QUKk1El8vFAku3Iaws-DvOZQQ.jpg', thumb: 'imgi_72_AHRPTWmyQzgxNaC0z7gJEEtCsxQyWCQSXCsoZ0p6KGicPMhJ6PfJsOyf84F1yzG0wUnE0LzKEXGIvmJ8QUKk1El8vFAku3Iaws-DvOZQQ.jpg' },
+    { id: 41, type: 'photo', category: 'roof', title: 'Waterproofing Project 41', location: 'Panchkula', src: 'imgi_73_AHRPTWl23ZNT5_VCl-DFaBKscryks3k9Xm_Db5-DXj2pAcv5kLNbaUUwUqrtfscoduM2P-rG5oHCoTRY1rgWcLrolsW-mNhdXw7mu5d6u.jpg', thumb: 'imgi_73_AHRPTWl23ZNT5_VCl-DFaBKscryks3k9Xm_Db5-DXj2pAcv5kLNbaUUwUqrtfscoduM2P-rG5oHCoTRY1rgWcLrolsW-mNhdXw7mu5d6u.jpg' },
+    { id: 42, type: 'photo', category: 'wall', title: 'Waterproofing Project 42', location: 'Bhankharpur, Punjab', src: 'imgi_76_AHRPTWn0fKi3vmgiqMM5rizRgeJrttSIQsnhGCofVm8lMdlYkIvCy4t4Bu_ZwhMsBqpS-skQgKb-Pmf-5vU-DXGXFtS6bq__5A0TmUqVM.jpg', thumb: 'imgi_76_AHRPTWn0fKi3vmgiqMM5rizRgeJrttSIQsnhGCofVm8lMdlYkIvCy4t4Bu_ZwhMsBqpS-skQgKb-Pmf-5vU-DXGXFtS6bq__5A0TmUqVM.jpg' },
+    { id: 43, type: 'photo', category: 'basement', title: 'Waterproofing Project 43', location: 'Zirakpur, Punjab', src: 'imgi_77_AHRPTWm8AABDbOXbJ30c5A5UFDZGBN9S8Rztdk6QZBAHD_gjGwDCi6v_B1zVsFln-pMrdC0HjOzYFrPem0vL1BeFPKVB_EhtDhq3OHPcZ.jpg', thumb: 'imgi_77_AHRPTWm8AABDbOXbJ30c5A5UFDZGBN9S8Rztdk6QZBAHD_gjGwDCi6v_B1zVsFln-pMrdC0HjOzYFrPem0vL1BeFPKVB_EhtDhq3OHPcZ.jpg' },
+    { id: 44, type: 'photo', category: 'basement', title: 'Waterproofing Project 44', location: 'Dera Bassi, Punjab', src: 'imgi_78_AHRPTWm8AABDbOXbJ30c5A5UFDZGBN9S8Rztdk6QZBAHD_gjGwDCi6v_B1zVsFln-pMrdC0HjOzYFrPem0vL1BeFPKVB_EhtDhq3OHPcZ.jpg', thumb: 'imgi_78_AHRPTWm8AABDbOXbJ30c5A5UFDZGBN9S8Rztdk6QZBAHD_gjGwDCi6v_B1zVsFln-pMrdC0HjOzYFrPem0vL1BeFPKVB_EhtDhq3OHPcZ.jpg' },
+    { id: 45, type: 'photo', category: 'roof', title: 'Waterproofing Project 45', location: 'Chandigarh', src: 'imgi_79_AHRPTWl8QG34hGYm20tuZ31M_fmRPErjpY0Z4C1o0G8EP6EFDeDQr1_cNU9Owu4aTWOlttqEU35DSdAmHKg0_CXHgClXB2n_UkTR_XG_d.jpg', thumb: 'imgi_79_AHRPTWl8QG34hGYm20tuZ31M_fmRPErjpY0Z4C1o0G8EP6EFDeDQr1_cNU9Owu4aTWOlttqEU35DSdAmHKg0_CXHgClXB2n_UkTR_XG_d.jpg' },
+    { id: 46, type: 'photo', category: 'wall', title: 'Waterproofing Project 46', location: 'Mohali, Punjab', src: 'imgi_82_AHRPTWnULyz7Rdh52rGf7Y0Oy2cCaZQrV7re-siE_UBt9-OXkFYHG5IAeOhXin2MlZWyxP3t841QMCQRQP6brd9dbZM7y_df8jag7XM4o.jpg', thumb: 'imgi_82_AHRPTWnULyz7Rdh52rGf7Y0Oy2cCaZQrV7re-siE_UBt9-OXkFYHG5IAeOhXin2MlZWyxP3t841QMCQRQP6brd9dbZM7y_df8jag7XM4o.jpg' },
+    { id: 47, type: 'photo', category: 'basement', title: 'Waterproofing Project 47', location: 'Panchkula', src: 'imgi_83_AHRPTWmItDfkPxDQ2mEz8jXe8FMxYYEdqKh_U8AUpak_J1ycwZA59vMVEZ7ZGtQlQx3yZ--WM0ADxO_uF9pyO-elC2Wd4o5kF5p3HPWQx.jpg', thumb: 'imgi_83_AHRPTWmItDfkPxDQ2mEz8jXe8FMxYYEdqKh_U8AUpak_J1ycwZA59vMVEZ7ZGtQlQx3yZ--WM0ADxO_uF9pyO-elC2Wd4o5kF5p3HPWQx.jpg' },
+    { id: 48, type: 'photo', category: 'basement', title: 'Waterproofing Project 48', location: 'Bhankharpur, Punjab', src: 'imgi_84_AHRPTWmItDfkPxDQ2mEz8jXe8FMxYYEdqKh_U8AUpak_J1ycwZA59vMVEZ7ZGtQlQx3yZ--WM0ADxO_uF9pyO-elC2Wd4o5kF5p3HPWQx.jpg', thumb: 'imgi_84_AHRPTWmItDfkPxDQ2mEz8jXe8FMxYYEdqKh_U8AUpak_J1ycwZA59vMVEZ7ZGtQlQx3yZ--WM0ADxO_uF9pyO-elC2Wd4o5kF5p3HPWQx.jpg' },
+    { id: 49, type: 'photo', category: 'roof', title: 'Waterproofing Project 49', location: 'Zirakpur, Punjab', src: 'imgi_85_AHRPTWnN-rq7ggou5D98QYYQ82hpzzFA6eh6HuZe7k3TReH9k_KpsbyjjuARV-obAVmKdFltgJs7rJs4L6Gk0ua9l-uthesymMzkbvNvk.jpg', thumb: 'imgi_85_AHRPTWnN-rq7ggou5D98QYYQ82hpzzFA6eh6HuZe7k3TReH9k_KpsbyjjuARV-obAVmKdFltgJs7rJs4L6Gk0ua9l-uthesymMzkbvNvk.jpg' },
+    { id: 50, type: 'photo', category: 'wall', title: 'Waterproofing Project 50', location: 'Dera Bassi, Punjab', src: 'imgi_86_AHRPTWnN-rq7ggou5D98QYYQ82hpzzFA6eh6HuZe7k3TReH9k_KpsbyjjuARV-obAVmKdFltgJs7rJs4L6Gk0ua9l-uthesymMzkbvNvk.jpg', thumb: 'imgi_86_AHRPTWnN-rq7ggou5D98QYYQ82hpzzFA6eh6HuZe7k3TReH9k_KpsbyjjuARV-obAVmKdFltgJs7rJs4L6Gk0ua9l-uthesymMzkbvNvk.jpg' },
+    { id: 51, type: 'photo', category: 'basement', title: 'Waterproofing Project 51', location: 'Chandigarh', src: 'imgi_89_AHRPTWkBiFEAiYdJPNQFOhvnpCsSO859bVlWx_Kes3kv5E5tFUxDMVxTMR5CL75iUXB1Bgoc0zz7k8GCxndj6oXUPtvTBLQyOcMwhVwyb.jpg', thumb: 'imgi_89_AHRPTWkBiFEAiYdJPNQFOhvnpCsSO859bVlWx_Kes3kv5E5tFUxDMVxTMR5CL75iUXB1Bgoc0zz7k8GCxndj6oXUPtvTBLQyOcMwhVwyb.jpg' },
+    { id: 52, type: 'photo', category: 'basement', title: 'Waterproofing Project 52', location: 'Mohali, Punjab', src: 'imgi_90_AHRPTWkBiFEAiYdJPNQFOhvnpCsSO859bVlWx_Kes3kv5E5tFUxDMVxTMR5CL75iUXB1Bgoc0zz7k8GCxndj6oXUPtvTBLQyOcMwhVwyb.jpg', thumb: 'imgi_90_AHRPTWkBiFEAiYdJPNQFOhvnpCsSO859bVlWx_Kes3kv5E5tFUxDMVxTMR5CL75iUXB1Bgoc0zz7k8GCxndj6oXUPtvTBLQyOcMwhVwyb.jpg' },
+    { id: 53, type: 'photo', category: 'roof', title: 'Waterproofing Project 53', location: 'Panchkula', src: 'imgi_92_AHRPTWnfn_BrE1586OKapURRpQhqUXP73ELG4SMkr27RgrbjQYxjmE14675sl1ftZUvVahqLLOCGqLfxchDDyptlGeijaMSU3NFVNq2YL.jpg', thumb: 'imgi_92_AHRPTWnfn_BrE1586OKapURRpQhqUXP73ELG4SMkr27RgrbjQYxjmE14675sl1ftZUvVahqLLOCGqLfxchDDyptlGeijaMSU3NFVNq2YL.jpg' },
+    { id: 54, type: 'photo', category: 'wall', title: 'Waterproofing Project 54', location: 'Bhankharpur, Punjab', src: 'imgi_98_AHRPTWnQZXc6RT06G8K08176FPQU32_fJqXlKenAPEXYv3ji_XeQuOpfKAeUnVhM93xzNxfeT_SmMoz7PVg7Z8Ocg1sDHThLGBydUNtUD.jpg', thumb: 'imgi_98_AHRPTWnQZXc6RT06G8K08176FPQU32_fJqXlKenAPEXYv3ji_XeQuOpfKAeUnVhM93xzNxfeT_SmMoz7PVg7Z8Ocg1sDHThLGBydUNtUD.jpg' },
+    { id: 55, type: 'photo', category: 'basement', title: 'Waterproofing Project 55', location: 'Zirakpur, Punjab', src: 'imgi_99_AHRPTWlgi8soTm7XmdzRoBSpnAw8g6d7CNlpLMsW1IO0DrR-sR6yHUvWGagqvyWgNYiXtWK6ol6Gj6xgnerVTR7m3lmzidte_JOLXKW8G.jpg', thumb: 'imgi_99_AHRPTWlgi8soTm7XmdzRoBSpnAw8g6d7CNlpLMsW1IO0DrR-sR6yHUvWGagqvyWgNYiXtWK6ol6Gj6xgnerVTR7m3lmzidte_JOLXKW8G.jpg' },
+
+  ];
+
+  // =========================================================================
+  // GALLERY SYSTEM CONTROLLER
+  // =========================================================================
+  let currentFilter = 'all';
+  let currentPage = 1;
+  const itemsPerPage = 12;
+  let activeFilteredList = [];
+  let currentLightboxIndex = 0;
+
+  // Update filter counters UI
+  function updateCounts() {
+    document.getElementById('count-all').textContent = galleryData.length;
+    document.getElementById('count-photo').textContent = galleryData.filter(item => item.type === 'photo').length;
+    document.getElementById('count-video').textContent = galleryData.filter(item => item.type === 'video').length;
+  }
+
+  // Render gallery grid
+  function renderGallery() {
+    // Filter items
+    if (currentFilter === 'all') {
+      activeFilteredList = galleryData;
+    } else if (currentFilter === 'photo' || currentFilter === 'video') {
+      activeFilteredList = galleryData.filter(item => item.type === currentFilter);
+    } else {
+      activeFilteredList = galleryData.filter(item => item.category === currentFilter);
+    }
+
+    const totalFiltered = activeFilteredList.length;
+    const visibleCount = Math.min(currentPage * itemsPerPage, totalFiltered);
+    const visibleItems = activeFilteredList.slice(0, visibleCount);
+
+    // Update Counter Text
+    document.getElementById('showing-count').textContent = visibleCount;
+    document.getElementById('total-count').textContent = totalFiltered;
+
+    // Grid Container
+    const gridContainer = document.getElementById('gallery-grid');
+    gridContainer.innerHTML = '';
+
+    visibleItems.forEach((item, index) => {
+      const card = document.createElement('div');
+      card.className = 'service-card bg-dark-2 rounded-2xl overflow-hidden border border-gray-700/50 reveal group cursor-pointer flex flex-col transition-all duration-300 hover:border-primary/60 hover:shadow-xl hover:shadow-primary/10';
+      
+      const isVideo = item.type === 'video';
+      const badgeClass = isVideo ? 'bg-red-600 text-white' : 'bg-primary text-white';
+      const badgeLabel = isVideo ? '<i class="fa fa-circle-play mr-1"></i> VIDEO' : '<i class="fa fa-camera mr-1"></i> PHOTO';
+
+      card.innerHTML = `
+        <div class="h-56 overflow-hidden relative bg-black">
+          <img src="${isVideo ? item.poster : item.thumb}" alt="${item.title}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 opacity-90 group-hover:opacity-100" />
+          
+          <!-- Top Badge -->
+          <div class="absolute top-3 right-3 ${badgeClass} text-[10px] font-bold tracking-wider px-2.5 py-1 rounded-full shadow-lg">
+            ${badgeLabel}
+          </div>
+
+          <!-- Category Badge -->
+          <div class="absolute top-3 left-3 bg-dark/80 backdrop-blur-sm text-gray-300 text-[10px] font-semibold uppercase px-2.5 py-1 rounded-full border border-gray-700">
+            ${item.category}
+          </div>
+
+          <!-- Play Overlay for Videos or Zoom for Photos -->
+          <div class="absolute inset-0 flex items-center justify-center bg-black/30 opacity-80 group-hover:opacity-100 transition-opacity">
+            ${isVideo ? `
+              <div class="w-14 h-14 bg-red-600/90 group-hover:bg-red-600 rounded-full flex items-center justify-center text-white shadow-2xl shadow-red-600/50 transform group-hover:scale-110 transition-transform">
+                <i class="fa fa-play text-xl ml-1"></i>
+              </div>
+            ` : `
+              <div class="w-12 h-12 bg-primary/90 group-hover:bg-primary rounded-full flex items-center justify-center text-white shadow-xl transform group-hover:scale-110 transition-transform">
+                <i class="fa fa-magnifying-glass-plus text-lg"></i>
+              </div>
+            `}
+          </div>
+        </div>
+
+        <div class="p-4 flex-grow flex flex-col justify-between">
+          <h4 class="font-heading font-bold text-white text-sm md:text-base group-hover:text-primary transition-colors line-clamp-1 mb-1">
+            ${item.title}
+          </h4>
+          <div class="flex items-center justify-between text-xs text-gray-400">
+            <span class="flex items-center gap-1"><i class="fa fa-location-dot text-primary text-xs"></i> ${item.location}</span>
+            <span class="text-primary font-semibold text-[11px] group-hover:underline">View ${isVideo ? 'Video' : 'Photo'} →</span>
+          </div>
+        </div>
+      `;
+
+      card.addEventListener('click', () => openLightbox(index));
+      gridContainer.appendChild(card);
+    });
+
+    // Animate reveal cards
+    setTimeout(() => {
+      gridContainer.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
+    }, 50);
+
+    // Toggle Load More Button
+    const loadMoreBtn = document.getElementById('load-more-btn');
+    if (visibleCount >= totalFiltered) {
+      document.getElementById('load-more-container').style.display = 'none';
+    } else {
+      document.getElementById('load-more-container').style.display = 'block';
+      loadMoreBtn.querySelector('span').textContent = `Load More Works (Showing ${visibleCount} of ${totalFiltered})`;
+    }
+  }
+
+  // Filter Buttons Click Handling
+  document.querySelectorAll('.gallery-filter-btn').forEach(btn => {
+    btn.addEventListener('click', function() {
+      document.querySelectorAll('.gallery-filter-btn').forEach(b => {
+        b.classList.remove('active', 'bg-primary', 'text-white', 'shadow-lg', 'shadow-primary/30');
+        b.classList.add('bg-dark-2', 'text-gray-300', 'hover:text-white', 'hover:bg-dark-3', 'border', 'border-gray-700/50');
+      });
+
+      this.classList.remove('bg-dark-2', 'text-gray-300', 'hover:bg-dark-3', 'border', 'border-gray-700/50');
+      this.classList.add('active', 'bg-primary', 'text-white', 'shadow-lg', 'shadow-primary/30');
+
+      currentFilter = this.getAttribute('data-filter');
+      currentPage = 1;
+      renderGallery();
+    });
+  });
+
+  // Load More Click Handling
+  document.getElementById('load-more-btn').addEventListener('click', function() {
+    currentPage++;
+    renderGallery();
+  });
+
+  // =========================================================================
+  // LIGHTBOX MODAL HANDLERS
+  // =========================================================================
+  const lightbox = document.getElementById('gallery-lightbox');
+  const lightboxImg = document.getElementById('lightbox-img');
+  const lightboxVideo = document.getElementById('lightbox-video');
+  const lightboxVideoSrc = document.getElementById('lightbox-video-src');
+  const lightboxTitle = document.getElementById('lightbox-title');
+  const lightboxLocation = document.getElementById('lightbox-location');
+  const lightboxCatLabel = document.getElementById('lightbox-cat-label');
+  const lightboxBadge = document.getElementById('lightbox-badge');
+  const lightboxIndex = document.getElementById('lightbox-index');
+
+  function openLightbox(index) {
+    currentLightboxIndex = index;
+    updateLightboxContent();
+    lightbox.classList.remove('hidden');
+    document.body.style.overflow = 'hidden'; // Prevent background scrolling
+  }
+
+  function updateLightboxContent() {
+    const item = activeFilteredList[currentLightboxIndex];
+    if (!item) return;
+
+    lightboxTitle.textContent = item.title;
+    lightboxLocation.textContent = item.location;
+    lightboxCatLabel.textContent = item.category + ' waterproofing';
+    lightboxIndex.textContent = `Item ${currentLightboxIndex + 1} of ${activeFilteredList.length}`;
+
+    if (item.type === 'video') {
+      lightboxBadge.textContent = 'VIDEO DEMO';
+      lightboxBadge.className = 'px-3 py-1 rounded-full text-xs font-bold uppercase bg-red-600 text-white tracking-wider';
+
+      lightboxImg.classList.add('hidden');
+      lightboxVideo.classList.remove('hidden');
+      
+      lightboxVideoSrc.src = item.src;
+      lightboxVideo.load();
+      lightboxVideo.play().catch(e => console.log('Autoplay prevented:', e));
+    } else {
+      lightboxBadge.textContent = 'PHOTO';
+      lightboxBadge.className = 'px-3 py-1 rounded-full text-xs font-bold uppercase bg-primary text-white tracking-wider';
+
+      lightboxVideo.pause();
+      lightboxVideo.classList.add('hidden');
+      lightboxImg.classList.remove('hidden');
+      lightboxImg.src = item.src;
+    }
+  }
+
+  function closeLightbox() {
+    lightbox.classList.add('hidden');
+    lightboxVideo.pause();
+    document.body.style.overflow = '';
+  }
+
+  function prevLightbox() {
+    currentLightboxIndex = (currentLightboxIndex - 1 + activeFilteredList.length) % activeFilteredList.length;
+    updateLightboxContent();
+  }
+
+  function nextLightbox() {
+    currentLightboxIndex = (currentLightboxIndex + 1) % activeFilteredList.length;
+    updateLightboxContent();
+  }
+
+  // Event Listeners for Lightbox
+  document.getElementById('lightbox-close').addEventListener('click', closeLightbox);
+  document.getElementById('lightbox-prev').addEventListener('click', prevLightbox);
+  document.getElementById('lightbox-next').addEventListener('click', nextLightbox);
+
+  // Close on outside click
+  lightbox.addEventListener('click', function(e) {
+    if (e.target === lightbox || e.target.classList.contains('overflow-hidden')) {
+      closeLightbox();
+    }
+  });
+
+  // Keyboard Navigation
+  window.addEventListener('keydown', function(e) {
+    if (lightbox.classList.contains('hidden')) return;
+    if (e.key === 'Escape') closeLightbox();
+    if (e.key === 'ArrowLeft') prevLightbox();
+    if (e.key === 'ArrowRight') nextLightbox();
+  });
+
+  // Initialize Gallery on page load
+  updateCounts();
+  renderGallery();
+</script>
+</body>
+</html>
+
+
